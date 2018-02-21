@@ -1,6 +1,6 @@
  ### _Windows Server 2016_
 | Product  | GVLK | 
-|:----------:|------:|
+|----------|------|
 | Windows Server 2016 Datacenter | CB7KF-BWN84-R7R2Y-793K2-8XDDG |
 | Windows Server 2016 Standard | WC2BQ-8NRM3-FDDYY-2BFGV-KHKQY |
 | Windows Server 2016 Essentials | JCKRF-N37P4-C2D82-9YXRT-4M63B |
@@ -9,7 +9,7 @@
 
 ### _Windows 10_
 | Product  | GVLK | 
-|:----------:|------:|
+|----------|------|
 | Windows 10 Professional | W269N-WFGWX-YVC9B-4J6C9-T83GX |
 | Windows 10 Professional N | MH37W-N47XK-V7XM9-C7227-GCQG9 |
 | Windows 10 Professional Education | 6TP4R-GNPTD-KYYHQ-7B7DP-J447Y |
@@ -29,7 +29,7 @@
 
 ### _Windows Server 2012 R2_
 | Product  | GVLK |
-|:----------:|------:|
+|----------|------|
 | Windows Server 2012 R2 Standard | D2N9P-3P6X9-2R39C-7RTCD-MDVJX |
 | Windows Server 2012 R2 Datacenter | W3GGN-FT8W3-Y4M27-J84CP-Q3VJ9 |
 | Windows Server 2012 R2 Essentials | KNC87-3J2TX-XB4WP-VCPJV-M4FWM |
@@ -37,7 +37,7 @@
 
 ### _Windows 8.1_
 | Product  | GVLK | 
-|:----------:|------:|
+|----------|------|
 | Windows 8.1 Professional | GCRJD-8NW9H-F2CDX-CCM8D-9D6T9 |
 | Windows 8.1 Professional N | HMCNV-VVBFX-7HMBH-CTY9B-B4FXY |
 | Windows 8.1 Professional WMC | 789NJ-TQK6T-6XTH8-J39CJ-J8D3P |
@@ -60,7 +60,7 @@
 
 ### _Windows Server 2012_
 | Product  | GVLK | 
-|:----------:|------:|
+|----------|------|
 | Windows Server 2012 / Windows 8 Core | BN3D2-R7TKB-3YPBD-8DRP2-27GG4 |
 | Windows Server 2012 N / Windows 8 Core N | 8N2M2-HWPGY-7PGT9-HGDD8-GVGGY |
 | Windows Server 2012 Single Language / Windows 8 Core Single Language | 2WN2H-YGCQR-KFX6K-CD6TF-84YXQ |
@@ -72,12 +72,12 @@
 					
 ### _Windows Server 2010_
 | Product  | GVLK | 
-|:----------:|------:|
+|----------|------|
 | Windows MultiPoint Server 2010 | 736RG-XDKJK-V34PF-BHK87-J6X3K |							
  				
 ### _Windows 8_
 | Product  | GVLK |
-|:----------:|------:|	
+|----------|------|	
 | Windows 8 Professional | NG4HW-VH26C-733KW-K6F98-J8CK4 |
 | Windows 8 Professional N | XCVCF-2NXM9-723PB-MHCB7-2RYQQ |
 | Windows 8 Professional WMC | GNBB8-YVD74-QJHX6-27H4K-8QHDG |
@@ -93,7 +93,7 @@
 
 ### _Windows Server 2008 R2_
 | Product  | GVLK |
-|:----------:|------:|
+|----------|------|
 | Windows Server 2008 R2 Web | 6TPJF-RBVHG-WBW2R-86QPH-6RTM4 |
 | Windows Server 2008 R2 HPC edition | TT8MH-CG224-D3D7Q-498W2-9QCTX |
 | Windows Server 2008 R2 Standard | YC6KT-GKW9T-YTKYR-T4X34-R7VHC |
@@ -103,7 +103,7 @@
 
 ### _Windows 7_
 | Product  | GVLK |
-|:----------:|------:|		
+|----------|------|		
 | Windows 7 Professional | FJ82H-XT6CR-J8D7P-XQJJ2-GPDD4 |
 | Windows 7 Professional N | MRPKT-YTG23-K7D7T-X2JMM-QY7MG |
 | Windows 7 Professional E | W82YF-2Q76Y-63HXB-FGJG9-GF7QX |
@@ -116,7 +116,7 @@
 					
 ### _Windows Server 2008_
 | Product  | GVLK |
-|:----------:|------:|
+|----------|------|
 | Windows Server 2008 Web | WYR28-R7TFJ-3X2YQ-YCY4H-M249D |
 | Windows Server 2008 Standard | TM24T-X9RMF-VWXK6-X8JC9-BFGM2 |
 | Windows Server 2008 Standard without Hyper-V | W7VD6-7JFBR-RX26B-YKQ3Y-6FFFJ |
@@ -129,7 +129,7 @@
 						
 ### _Windows Vista_
 | Product  | GVLK |
-|:----------:|------:|
+|----------|------|
 | Windows Vista Business | YFKBB-PQJJV-G996G-VWGXY-2V3X8 |
 | Windows Vista Business N | HMBQG-8H2RH-C77VX-27R82-VMQBT |
 | Windows Vista Enterprise | VKK3X-68KWM-X2YGT-QR4M6-4BWMV |
