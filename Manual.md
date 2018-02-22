@@ -50,31 +50,97 @@ where command line options are:
 
 Following tables lists _SLMGR_ more relevant options and a brief description of each. Most of the parameters configure the KMS host.
 
-| Global options | Description |
-|----------------|-------------|
-| /ipk <_ProductKey_> | Attempts to install a 5×5 _ProductKey_ for Windows or <br /> other application identified by the _ProductKey_. If the key is valid, this is installed. <br /> If a key is already installed, it's silently replaced.|
-| /ato [_ActivationID_] | Prompts Windows to attempt online activation, for retail and volume systems with KMS host key. <br /> Specifying the _ActivationID_ parameter isolates the effects <br /> of the option to the edition associated with that value.|
-| /dli [_ActivationID_ ; _All_] | Display license information. <br /> Specifying the _ActivationID_ parameter displays the license <br /> information for the specified edition associated <br /> with that _ActivationID_. Specifying _All_ will display all applicable installed <br /> products’ license information. <br /> Useful for retrieve the current KMS activation count from the KMS host.|
-| /dlv [_ActivationID_ ; _All_] | Display detailed license information. |
-| /xpr [_ActivationID_] | Display the activation expiration date for the current license state. |
+<table width="700" cellspacing="0" cellpadding="0">
+    <colgroup>
+       <col span="1" width="250">
+       <col span="1" width="450">
+    </colgroup>
+    <thead><tr><th>Global options</th><th>Description</th></tr></thead>
+    <tbody>
+        <tr>
+            <td>/ipk <<i>ProductKey</i>></td>
+            <td>Attempts to install a 5×5 <i>ProductKey</i> for Windows or other application identified by the <i>ProductKey</i>. If the key is valid, this is installed. If a key is already installed, it's silently replaced.</td>
+        </tr>
+         <tr>
+            <td>/ato [<i>ActivationID</i>]</td>
+            <td>Prompts Windows to attempt online activation, for retail and volume systems with KMS host key. Specifying the <i>ActivationID</i> parameter isolates the effects of the option to the edition associated with that value.</td>
+         </tr>
+         <tr>
+            <td>/dli [<i>ActivationID</i> | <i>All</i>]</td>
+            <td>Display license information. Specifying the <i>ActivationID</i> parameter displays the license information for the specified edition associated with that <i>ActivationID</i>. Specifying <i>All</i> will display all applicable installed products’ license information. Useful for retrieve the current KMS activation count from the KMS host.</td>
+         </tr>
+         <tr>
+            <td>/dlv [<i>ActivationID</i> | <i>All</i>]</td>
+            <td>Display detailed license information.</td>
+         </tr>
+         <tr>
+            <td>/xpr [<i>ActivationID</i>]</td>
+            <td>Display the activation expiration date for the current license state.</td>
+         </tr>
+    </tbody>
+</table>
 
-| Advanced options | Description |
-|------------------|-------------|
-| /cpky	| Some servicing operations require the product key to be <br /> available in the registry during Out-of-Box Experience <br /> ( OOBE ) operations. So this option removes the <br /> product key from the registry to prevent from being stolen by malicious code.|
-| /ilc <_licensefile_> | Installs the _licensefile_ specified by the required parameter. |
-| /rilc | Reinstalls all licenses stored in _%SystemRoot%\system32\oem_ <br /> and _%SystemRoot%\System32\spp\tokens_. |
-| /rearm | Resets the activation timers. |
-| /rearm-app <_ApplicationID_> | Resets the licensing status of the specified application. |
-| /rearm-sku <_ApplicationID_> | Resets the licensing status of the specified _SKU_.|
-| /upk [_ActivationID_] |Uninstalls the product key of the current Windows edition. <br /> After a restart, the system will be in an unlicensed state <br /> unless a new product key is installed.|
-| /dti [_ActivationID_] | Displays installation ID for offline activation <br /> of the KMS host for Windows ( default ) or the application that is <br /> identified when its _ActivationID_ is provided.|
-| /atp [_ConfirmationID_][_ActivationID_] | Activate product with user-provided _ConfirmationID_. |
-	
-		
+<table width="700" cellspacing="0" cellpadding="0">
+    <colgroup>
+       <col span="1" width="250">
+       <col span="1" width="450">
+    </colgroup>
+    <thead><tr><th>Advanced options</th><th>Description</th></tr></thead>
+    <tbody>
+        <tr>
+            <td>/cpky</td>
+            <td>Some servicing operations require the product key to be available in the registry during Out-of-Box Experience ( OOBE ) operations. So this option removes the product key from the registry to prevent from being stolen by malicious code.</td>
+        </tr>
+         <tr>
+            <td>/ilc <<i>licensefile</i>></td>
+            <td>Installs the <i>licensefile</i> specified by the required parameter.</td>
+         </tr>
+         <tr>
+            <td>/rilc</td>
+            <td>Reinstalls all licenses stored in <i>%SystemRoot%\system32\oem</i> and <i>%SystemRoot%\System32\spp\tokens</i>.</td>
+         </tr>
+         <tr>
+            <td>/rearm</td>
+            <td>Resets the activation timers.</td>
+         </tr>
+         <tr>
+            <td>/rearm-app <<i>ApplicationID</i>></td>
+            <td>Resets the licensing status of the specified application.</td>
+         </tr>
+         <tr>
+            <td>/rearm-sku <<i>ApplicationID</i>></td>
+            <td>Resets the licensing status of the specified <i>SKU</i>.</td>
+         </tr>
+         <tr>
+            <td>/upk [<i>ActivationID</i>]</td>
+            <td>Uninstalls the product key of the current Windows edition. After a restart, the system will be in an unlicensed state unless a new product key is installed.</td>
+         </tr>
+         <tr>
+            <td>/dti [<i>ActivationID</i>]</td>
+            <td>Displays installation ID for offline activation of the KMS host for Windows ( default ) or the application that is identified when its <i>ActivationID</i> is provided.</td>
+         </tr>
+         <tr>
+            <td>/atp [<i>ConfirmationID</i>][<i>ActivationID</i>]</td>
+            <td>Activate product with user-provided <i>ConfirmationID</i>.</td>
+         </tr>
+    </tbody>
+</table>
 
-
-
-
-
-
+<table width="750" cellspacing="0" cellpadding="0">
+    <colgroup>
+       <col span="1" width="250">
+       <col span="1" width="450">
+    </colgroup>
+    <thead><tr><th>KMS client option</th><th>Description</th></tr></thead>
+    <tbody>
+        <tr>
+            <td>/skms <<i>Name</i>[:<i>Port</i>] ; : <i>Port</i>> [<i>ActivationID</i>]</td>
+            <td>Specifies the name and the port of the KMS host computer to contact. Setting this value disables auto-detection of the KMS host. If the KMS host uses IPv6 only, the address must be specified in the format [<i>hostname</i>]:<i>port</i>.</td>
+        </tr>
+         <tr>
+            <td>/skms-domain <FQDN> [<i>ActivationID</i>]</td>
+            <td>Sets the specific DNS domain in which all KMS SRV records can be found. This setting has no effect if the specific single KMS host is set with the /skms option. Use this option, especially in disjoint namespace environments, to force KMS to ignore the DNS suffix search list and look for KMS host records in the specified DNS domain instead. </td>
+         </tr>
+    </tbody>
+</table>
 
