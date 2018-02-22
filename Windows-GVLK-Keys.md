@@ -22,10 +22,10 @@
 | Windows 10 Enterprise 2015 LTSB N | 2F77B-TNFGY-69QQF-B8YKP-D69TJ <br /> RW7WN-FMT44-KRGBK-G44WK-QV7YK |
 | Windows 10 Enterprise 2016 LTSB | DCPHK-NFMTC-H88MJ-PFHPY-QJ4BJ |
 | Windows 10 Enterprise 2016 LTSB N | QFFDN-GRT3P-VKWWX-X7T3R-8B639 |
-| Windows 10 Home / Core | TX9XD-98N7V-6WMQ6-BX7FG-H8Q99 |
-| Windows 10 Home / Core N | 3KHY7-WNT83-DGQKR-F7HPR-844BM |
-| Windows 10 Home / Core Single Language | 7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH |
-| Windows 10 Home / Core Country Specific | PVMJN-6DFY6-9CCP6-7BKTT-D3WVR |
+| Windows 10 Home <br /> Windows 10 Core | TX9XD-98N7V-6WMQ6-BX7FG-H8Q99 |
+| Windows 10 Home N <br /> Windows 10 Core N | 3KHY7-WNT83-DGQKR-F7HPR-844BM |
+| Windows 10 Home Single Language <br /> Windows 10 Core Single Language | 7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH |
+| Windows 10 Home Country Specific <br /> Windows 10 Core Country Specific | PVMJN-6DFY6-9CCP6-7BKTT-D3WVR |
 
 ### _Windows Server 2012 R2_
 | Product  | GVLK |
@@ -61,10 +61,10 @@
 ### _Windows Server 2012_
 | Product  | GVLK | 
 |----------|------|
-| Windows Server 2012 / Windows 8 Core | BN3D2-R7TKB-3YPBD-8DRP2-27GG4 |
-| Windows Server 2012 N / Windows 8 Core N | 8N2M2-HWPGY-7PGT9-HGDD8-GVGGY |
-| Windows Server 2012 Single Language / Windows 8 Core Single Language | 2WN2H-YGCQR-KFX6K-CD6TF-84YXQ |
-| Windows Server 2012 Country Specific / Windows 8 Core Country Specific | 4K36P-JN4VD-GDC6V-KDT89-DYFKP |
+| Windows Server 2012 <br /> Windows 8 Core | BN3D2-R7TKB-3YPBD-8DRP2-27GG4 |
+| Windows Server 2012 N <br /> Windows 8 Core N | 8N2M2-HWPGY-7PGT9-HGDD8-GVGGY |
+| Windows Server 2012 Single Language <br /> Windows 8 Core Single Language | 2WN2H-YGCQR-KFX6K-CD6TF-84YXQ |
+| Windows Server 2012 Country Specific <br /> Windows 8 Core Country Specific | 4K36P-JN4VD-GDC6V-KDT89-DYFKP |
 | Windows Server 2012 Standard | XC9B7-NBPP2-83J2H-RHMBY-92BT4 |
 | Windows Server 2012 MultiPoint Standard | HM7DN-YVMH3-46JC3-XYTG7-CYQJJ |
 | Windows Server 2012 MultiPoint Premium | XNH6W-2V9GX-RGJ4K-Y8X6F-QGJ2G |
@@ -73,7 +73,7 @@
 ### _Windows Server 2010_
 | Product  | GVLK | 
 |----------|------|
-| Windows MultiPoint Server 2010 | 736RG-XDKJK-V34PF-BHK87-J6X3K |							
+| Windows MultiPoint Server 2010 | 736RG-XDKJK-V34PF-BHK87-J6X3K |						
  				
 ### _Windows 8_
 | Product  | GVLK |
@@ -85,10 +85,10 @@
 | Windows 8 Enterprise N | JMNMF-RHW7P-DMY6X-RF3DR-X2BQT |
 | Windows 8 Embedded Industry Professional |JVPDN-TBWJW-PD94V-QYKJ2-KWYQM <br /> RYXVT-BNQG7-VD29F-DBMRY-HT73M |
 | Windows 8 Embedded Industry Enterprise | NKB3R-R2F8T-3XCDP-7Q2KW-XWYQ2 |
-| Windows 8 Core / Windows Server 2012 | BN3D2-R7TKB-3YPBD-8DRP2-27GG4 |
-| Windows 8 Core N / Windows Server 2012 N | 8N2M2-HWPGY-7PGT9-HGDD8-GVGGY |
-| Windows 8 Core Single Language / Windows Server 2012 Single Language | 2WN2H-YGCQR-KFX6K-CD6TF-84YXQ |
-| Windows 8 Core Country Specific / Windows Server 2012 Country Specific | 4K36P-JN4VD-GDC6V-KDT89-DYFKP |
+| Windows 8 Core <br /> Windows Server 2012 | BN3D2-R7TKB-3YPBD-8DRP2-27GG4 |
+| Windows 8 Core N <br /> Windows Server 2012 N | 8N2M2-HWPGY-7PGT9-HGDD8-GVGGY |
+| Windows 8 Core Single Language <br /> Windows Server 2012 Single Language | 2WN2H-YGCQR-KFX6K-CD6TF-84YXQ |
+| Windows 8 Core Country Specific <br /> Windows Server 2012 Country Specific | 4K36P-JN4VD-GDC6V-KDT89-DYFKP |
 | Windows 8 Core ARM | DXHJF-N9KQX-MFPVR-GHGQK-Y7RKV |
 
 ### _Windows Server 2008 R2_
