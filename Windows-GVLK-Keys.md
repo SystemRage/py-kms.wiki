@@ -99,7 +99,7 @@
 | Windows Server 2008 R2 Standard | YC6KT-GKW9T-YTKYR-T4X34-R7VHC |
 | Windows Server 2008 R2 Enterprise | 489J6-VHDMP-X63PK-3K798-CPX3Y |
 | Windows Server 2008 R2 Datacenter | 74YFP-3QFB3-KQT8W-PMXWJ-7M648 |
-| Windows Server 2008 R2 for Itanium-based Systems | GT63C-RJFQ3-4GMB6-BRFB9-CB83V |
+| Windows Server 2008 R2 for <br /> Itanium-based Systems | GT63C-RJFQ3-4GMB6-BRFB9-CB83V |
 
 ### _Windows 7_
 | Product  | GVLK |
@@ -119,13 +119,13 @@
 |----------|------|
 | Windows Server 2008 Web | WYR28-R7TFJ-3X2YQ-YCY4H-M249D |
 | Windows Server 2008 Standard | TM24T-X9RMF-VWXK6-X8JC9-BFGM2 |
-| Windows Server 2008 Standard without Hyper-V | W7VD6-7JFBR-RX26B-YKQ3Y-6FFFJ |
+| Windows Server 2008 Standard <br /> without Hyper-V | W7VD6-7JFBR-RX26B-YKQ3Y-6FFFJ |
 | Windows Server 2008 Enterprise | YQGMW-MPWTJ-34KDK-48M3W-X4Q6V |
-| Windows Server 2008 Enterprise without Hyper-V | 39BXF-X8Q23-P2WWT-38T2F-G3FPG |
-| Windows Server 2008 HPC edition (Computer Cluster) | RCTX3-KWVHP-BR6TB-RB6DM-6X7HP |
+| Windows Server 2008 Enterprise <br /> without Hyper-V | 39BXF-X8Q23-P2WWT-38T2F-G3FPG |
+| Windows Server 2008 HPC edition <br /> (Computer Cluster) | RCTX3-KWVHP-BR6TB-RB6DM-6X7HP |
 | Windows Server 2008 Datacenter | 7M67G-PC374-GR742-YH8V4-TCBY3 |
-| Windows Server 2008 Datacenter without Hyper-V | 22XQ2-VRXRG-P8D42-K34TD-G3QQC |
-| Windows Server 2008 for Itanium-Based Systems | 4DWFP-JF3DJ-B7DTH-78FJB-PDRHK |
+| Windows Server 2008 Datacenter <br /> without Hyper-V | 22XQ2-VRXRG-P8D42-K34TD-G3QQC |
+| Windows Server 2008 for <br /> Itanium-Based Systems | 4DWFP-JF3DJ-B7DTH-78FJB-PDRHK |
 						
 ### _Windows Vista_
 | Product  | GVLK |
@@ -147,14 +147,14 @@
 | Windows 10 Professional WMC Pre-Release | NKPM6-TCVPT-3HRFX-Q4H9B-QJ34Y |
 | Windows 10 Core ARM Pre-Release | 7NX88-X6YM3-9Q3YT-CCGBF-KBVQF |
 | Windows 10 Core Connected N Pre-Release | JQNT7-W63G4-WX4QX-RD9M9-6CPKM |
-| Windows 10 Core Connected Single Language Pre-Release | QQMNF-GPVQ6-BFXGG-GWRCX-7XKT7 |
-| Windows 10 Core Connected Country Specific Pre-Release | FTNXM-J4RGP-MYQCV-RVM8R-TVH24 |
+| Windows 10 Core Connected <br /> Single Language Pre-Release | QQMNF-GPVQ6-BFXGG-GWRCX-7XKT7 |
+| Windows 10 Core Connected <br /> Country Specific Pre-Release | FTNXM-J4RGP-MYQCV-RVM8R-TVH24 |
 | Windows 10 Core Connected Pre-Release | DJMYQ-WN6HG-YJ2YX-82JDB-CWFCW |
 | Windows 10 Professional S Pre-Release | 3NF4D-GF9GY-63VKH-QRC3V-7QW8P <br /> NFDD9-FX3VM-DYCKP-B8HT8-D9M2C |
 | Windows 10 Professional S N Pre-Release | KNDJ3-GVHWT-3TV4V-36K8Y-PR4PF <br /> 8Q36Y-N2F39-HRMHT-4XW33-TCQR4 |
-| Windows 10 Professional Student Pre-Release | YNXW3-HV3VB-Y83VG-KPBXM-6VH3Q |
-| Windows 10 Professional Student N Pre-Release | 8G9XJ-GN6PJ-GW787-MVV7G-GMR99 |
+| Windows 10 Professional <br /> Student Pre-Release | YNXW3-HV3VB-Y83VG-KPBXM-6VH3Q |
+| Windows 10 Professional <br /> Student N Pre-Release | 8G9XJ-GN6PJ-GW787-MVV7G-GMR99 |
 | Windows 8.1 Embedded Industry Beta | XY4TQ-CXNVJ-YCT73-HH6R7-R897X |
-| Windows 8.1 Embedded Industry Automotive Beta | GN2X2-KXTK6-P92FR-VBB9G-PDJFP |
-| Windows 8.1 Embedded Industry Enterprise Beta | XCNC9-BPK3C-KCCMD-FTDTC-KWY4G |
+| Windows 8.1 Embedded Industry <br /> Automotive Beta | GN2X2-KXTK6-P92FR-VBB9G-PDJFP |
+| Windows 8.1 Embedded Industry <br /> Enterprise Beta | XCNC9-BPK3C-KCCMD-FTDTC-KWY4G |
 | Windows Server HI / HI Core | 7VX4N-3VDHQ-VYGHB-JXJVP-9QB26 |
