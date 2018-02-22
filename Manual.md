@@ -131,16 +131,67 @@ Following tables lists _SLMGR_ more relevant options and a brief description of 
        <col span="1" width="250">
        <col span="1" width="450">
     </colgroup>
-    <thead><tr><th>KMS client option</th><th>Description</th></tr></thead>
+    <thead><tr><th>KMS client options</th><th>Description</th></tr></thead>
     <tbody>
         <tr>
-            <td>/skms <<i>Name</i>[:<i>Port</i>] ; : <i>Port</i>> [<i>ActivationID</i>]</td>
+            <td>/skms <<i>Name</i>[:<i>Port</i>] | : <i>port</i>> [<i>ActivationID</i>]</td>
             <td>Specifies the name and the port of the KMS host computer to contact. Setting this value disables auto-detection of the KMS host. If the KMS host uses IPv6 only, the address must be specified in the format [<i>hostname</i>]:<i>port</i>.</td>
         </tr>
          <tr>
-            <td>/skms-domain <FQDN> [<i>ActivationID</i>]</td>
+            <td>/skms-domain <<i>FQDN</i>> [<i>ActivationID</i>]</td>
             <td>Sets the specific DNS domain in which all KMS SRV records can be found. This setting has no effect if the specific single KMS host is set with the /skms option. Use this option, especially in disjoint namespace environments, to force KMS to ignore the DNS suffix search list and look for KMS host records in the specified DNS domain instead. </td>
          </tr>
+         <tr>
+            <td>/ckms [<i>ActivationID</i>]</td>
+            <td>Removes the specified KMS hostname, address, and port information from the registry and restores KMS                   auto-discovery behavior.</td>
+         </tr>
+         <tr>
+            <td>/skhc</td>
+            <td>Enables KMS host caching ( default ), which blocks the use of DNS priority and weight after the initial discovery of a working KMS host. If the system can no longer contact the working KMS host, discovery will be attempted again.</td>
+         </tr>
+         </tr>
+         <tr>
+            <td>/ckhc</td>
+            <td>Disables KMS host caching. This setting instructs the client to use DNS auto-discovery each time it attempts KMS activation ( recommended when using priority and weight ).</td>
+         </tr>
+         <tr>
+            <td>/sai <<i>ActivationInterval</i>></td>
+            <td>Changes how often a KMS client attempts to activate itself when it cannot find a KMS host. Replace <i>ActivationInterval</i> with a number of minutes between 15 minutes an 30 days. The default setting is 120.</td>
+         </tr>
+         </tr>
+         <tr>
+            <td>/sri <<i>RenewalInterval</i>></td>
+            <td>Changes how often a KMS client attempts to renew its activation by contacting a KMS host. Replace <i>RenewalInterval</i> with a number of minutes between 15 minutes an 30 days. The default setting is 10080 ( 7 days ).</td>
+         </tr>
+         <tr>
+            <td>/sprt <<i>PortNumber</i>></td>
+            <td>Sets the TCP communications port on a KMS host. It replaces PortNumber with the TCP port number to use. The default setting is 1688.</td>
+         </tr>
+         </tr>
+         <tr>
+            <td>/sdns</td>
+            <td>Enables automatic DNS publishing by the KMS host.</td>
+         </tr>
+         </tr>
+         <tr>
+            <td>/cdns</td>
+            <td>Disables automatic DNS publishing by a KMS host.</td>
+         </tr>
+         </tr>
+         <tr>
+            <td>/spri</td>
+            <td>Sets the priority of KMS host processes to <i>Normal</i>.</td>
+         </tr>
+         </tr>
+         <tr>
+            <td>/cpri</td>
+            <td>Set the KMS priority to <i>Low</i>.</td>
+         </tr>
+         <tr>
+            <td>/act-type [<i>ActivationType</i>] [<i>ActivationID<i/>]</td>
+            <td>Sets a value in the registry that limits volume activation to a single type. <i>ActivationType</i> 1 limits activation to active directory only; 2 limits it to KMS activation; 3 to token-based activation. The 0 option allows any activation type and is the default value.</td>
     </tbody>
 </table>
 
+The Office Software Protection Platform script ( _ospp.vbs_ ) can help you to configure and test volume license editions of Office client products.
+You must open a command prompt by using administrator permissions and navigate to the folder that contains the 	script. The script is located in the folder of Office installation ( _\Office14_ for Office 2010, _\Office15_ for Office 2013, _\Office16_ for Office 2016 ):
