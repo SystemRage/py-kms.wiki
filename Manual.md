@@ -26,7 +26,7 @@ Office 2013: http://technet.microsoft.com/en-us/library/dn385360.aspx
 ```
 There are also not official keys for consumer-only versions of Windows that require 
 activation renewal every 45 days ( Windows 8.1 ) or 30 days ( Windows 8 ).
-More complete and well defined lists are available here "" and here "".
+More complete and well defined lists are available [here](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys) and [here](https://github.com/SystemRage/py-kms/wiki/Office-GVLK-Keys)
 
 ## SLMGR and OSPP commands
 The software License Manager ( _slmgr.vbs_ ) is a Visual Basic script used to configure and retrieve Volume 	Activation information. The script can be run locally or remotely on the target computer, using the Windows-based script host ( _wscript.exe_ ) or the command-based script host ( _cscript.exe_ ), and administrators can specify which script engine to use. If no script engine is specified, SLMGR runs using the default script engine ( note: it's recommended the cscript.exe script engine that resides in the system32 directory ).
@@ -53,21 +53,22 @@ Following tables lists _SLMGR_ more relevant options and a brief description of 
 | Global options | Description |
 |----------------|-------------|
 | /ipk <_ProductKey_> | Attempts to install a 5×5 _ProductKey_ for Windows or <br /> other application identified by the _ProductKey_. If the key is valid, this is installed. <br /> If a key is already installed, it's silently replaced.|
-| /ato [_ActivationID_] | Prompts Windows to attempt online activation, for retail and volume <br /> systems with KMS host key. Specifying the _ActivationID_ parameter isolates the effects <br /> of the option to the edition associated with that value.|
-| /dli [_ActivationID_ ; _All_] | Display license information. Specifying the _ActivationID_ <br /> parameter displays the license information for the specified edition associated <br /> with that _ActivationID_. Specifying _All_ will display all applicable installed products’ license information. <br /> Useful for retrieve the current KMS activation count from the KMS host.|
+| /ato [_ActivationID_] | Prompts Windows to attempt online activation, for retail and volume systems with KMS host key. <br /> Specifying the _ActivationID_ parameter isolates the effects <br /> of the option to the edition associated with that value.|
+| /dli [_ActivationID_ ; _All_] | Display license information. <br /> Specifying the _ActivationID_ parameter displays the license <br /> information for the specified edition associated <br /> with that _ActivationID_. Specifying _All_ will display all applicable installed <br /> products’ license information. <br /> Useful for retrieve the current KMS activation count from the KMS host.|
 | /dlv [_ActivationID_ ; _All_] | Display detailed license information. |
 | /xpr [_ActivationID_] | Display the activation expiration date for the current license state. |
 
 | Advanced options | Description |
 |------------------|-------------|
-| /cpky	| Some servicing operations require the product key to be <br /> available in the registry during Out-of-Box Experience ( OOBE ) operations. So this option removes the <br /> product key from the registry to prevent from being stolen by malicious code.|
+| /cpky	| Some servicing operations require the product key to be <br /> available in the registry during Out-of-Box Experience <br /> ( OOBE ) operations. So this option removes the <br /> product key from the registry to prevent from being stolen by malicious code.|
 | /ilc <_licensefile_> | Installs the _licensefile_ specified by the required parameter. |
 | /rilc | Reinstalls all licenses stored in _%SystemRoot%\system32\oem_ <br /> and _%SystemRoot%\System32\spp\tokens_. |
 | /rearm | Resets the activation timers. |
 | /rearm-app <_ApplicationID_> | Resets the licensing status of the specified application. |
 | /rearm-sku <_ApplicationID_> | Resets the licensing status of the specified _SKU_.|
-| /upk [_ActivationID_] |Uninstalls the product key of the current Windows edition. <br /> After a restart, the system will be in an unlicensed state unless a new product key is installed.|
-|||
+| /upk [_ActivationID_] |Uninstalls the product key of the current Windows edition. <br /> After a restart, the system will be in an unlicensed state <br /> unless a new product key is installed.|
+| /dti [_ActivationID_] | Displays installation ID for offline activation <br /> of the KMS host for Windows ( default ) or the application that is <br /> identified when its _ActivationID_ is provided.|
+| /atp [_ConfirmationID_][_ActivationID_] | Activate product with user-provided _ConfirmationID_. |
 	
 		
 
