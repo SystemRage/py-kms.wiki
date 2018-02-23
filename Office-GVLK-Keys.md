@@ -1,26 +1,33 @@
  ### _Office 2016_
-| Product  | GVLK | 
-|----------|------|
-| Office Professional Plus 2016 | XQNVK-8JYDB-WJ9W3-YJ8YR-WFG99 |
-| Office Standard 2016 | JNRGM-WHDWX-FJJG3-K47QV-DRTFM |
-| Project Professional 2016 | YG9NW-3K39V-2T3HJ-93F3Q-G83KT |
-| Project Professional 2016 C2R | ?????-?????-?????-?????-????? |
-| Project Standard 2016 | GNFHQ-F6YQM-KQDGJ-327XX-KQBVC |
-| Project Standard 2016 C2R | ?????-?????-?????-?????-????? |
-| Visio Professional 2016 | PD3PC-RHNGV-FXJ29-8JK7D-RJRJK |
-| Visio Professional 2016 C2R | ?????-?????-?????-?????-????? |
-| Visio Standard 2016 | 7WHWN-4T7MP-G96JF-G33KR-W8GF4 |
-| Visio Standard 2016 C2R | ?????-?????-?????-?????-????? |	
-| Access 2016 | GNH9Y-D2J4T-FJHGG-QRVH7-QPFDW |
-| Excel 2016 | 9C2PK-NWTVB-JMPW8-BFT28-7FTBF |
-| Mondo 2016 | ?????-?????-?????-?????-????? |	
-| Mondo Retail 2016 | ?????-?????-?????-?????-????? |
-| OneNote 2016 | DR92N-9HTF2-97XKM-XW2WJ-XW3J6 |	
-| Outlook 2016 | R69KK-NTPKF-7M3Q4-QYBHW-6MT9B |
-| PowerPoint 2016 | J7MQP-HNJ4Y-WJ7YM-PFYGF-BY6C6 |
-| Publisher 2016 | F47MM-N3XJP-TQXJ9-BP99D-8K837 |
-| Skype for Business 2016 | 869NQ-FJ69K-466HW-QYCP2-DDBV6 |
-| Word 2016 | WXY84-JN2Q9-RBCCQ-3Q3J3-3PFJ6 |
+<table width="650" cellspacing="0" cellpadding="0">
+    <colgroup>
+       <col span="1" width="300">
+       <col span="1" width="350">
+    </colgroup>
+    <thead><tr><th>Product</th><th>GVLK</th></tr></thead>
+    <tbody>
+         <tr><td>Office Professional Plus 2016</td><td>XQNVK-8JYDB-WJ9W3-YJ8YR-WFG99</td></tr>
+         <tr><td>Office Standard 2016</td><td>JNRGM-WHDWX-FJJG3-K47QV-DRTFM</td></tr>
+         <tr><td>Project Professional 2016</td><td>YG9NW-3K39V-2T3HJ-93F3Q-G83KT</td></tr>
+         <tr><td>Project Professional 2016 C2R</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Project Standard 2016</td><td>GNFHQ-F6YQM-KQDGJ-327XX-KQBVC</td></tr>
+         <tr><td>Project Standard 2016 C2R</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Visio Professional 2016</td><td>PD3PC-RHNGV-FXJ29-8JK7D-RJRJK</td></tr>
+         <tr><td>Visio Professional 2016 C2R</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Visio Standard 2016</td><td>7WHWN-4T7MP-G96JF-G33KR-W8GF4</td></tr>
+         <tr><td>Visio Standard 2016 C2R</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Access 2016</td><td>GNH9Y-D2J4T-FJHGG-QRVH7-QPFDW</td></tr>
+         <tr><td>Excel 2016</td><td>9C2PK-NWTVB-JMPW8-BFT28-7FTBF</td></tr>
+         <tr><td>Mondo 2016</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Mondo Retail 2016</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>OneNote 2016</td><td>DR92N-9HTF2-97XKM-XW2WJ-XW3J6</td></tr>
+         <tr><td>Outlook 2016</td><td>R69KK-NTPKF-7M3Q4-QYBHW-6MT9B</td></tr>
+         <tr><td>PowerPoint 2016</td><td>J7MQP-HNJ4Y-WJ7YM-PFYGF-BY6C6</td></tr>
+         <tr><td>Publisher 2016</td><td>F47MM-N3XJP-TQXJ9-BP99D-8K837</td></tr>
+         <tr><td>Skype for Business 2016</td><td>869NQ-FJ69K-466HW-QYCP2-DDBV6</td></tr>
+         <tr><td>Word 2016</td><td>WXY84-JN2Q9-RBCCQ-3Q3J3-3PFJ6</td></tr>
+    </tbody>
+</table>
 
 ### _Office 2013_
 | Product  | GVLK | 
