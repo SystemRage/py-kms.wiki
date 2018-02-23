@@ -19,22 +19,24 @@ To remember you can't activate Windows 8.1 ( and above ) on a KMS server hosted 
 
 ## About GVLK keys
 The GVLK keys for products sold via volume license contracts ( renewal every 180 days ) are published on 	Microsoft’s Technet web site.
-```
-Windows:     http://technet.microsoft.com/en-us/library/jj612867.aspx
-Office 2010: http://technet.microsoft.com/en-us/library/ee624355(v=office.14).aspx#section2_3
-Office 2013: http://technet.microsoft.com/en-us/library/dn385360.aspx
-```
+
+* Windows:     http://technet.microsoft.com/en-us/library/jj612867.aspx
+
+* Office 2010: http://technet.microsoft.com/en-us/library/ee624355(v=office.14).aspx#section2_3
+
+* Office 2013: http://technet.microsoft.com/en-us/library/dn385360.aspx
+
 There are also not official keys for consumer-only versions of Windows that require 
 activation renewal every 45 days ( Windows 8.1 ) or 30 days ( Windows 8 ).
-More complete and well defined lists are available [here](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys) and [here](https://github.com/SystemRage/py-kms/wiki/Office-GVLK-Keys)
+More complete and well defined lists are available [here](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys) and [here](https://github.com/SystemRage/py-kms/wiki/Office-GVLK-Keys).
 
 ## SLMGR and OSPP commands
-The software License Manager ( _slmgr.vbs_ ) is a Visual Basic script used to configure and retrieve Volume 	Activation information. The script can be run locally or remotely on the target computer, using the Windows-based script host ( _wscript.exe_ ) or the command-based script host ( _cscript.exe_ ), and administrators can specify which script engine to use. If no script engine is specified, SLMGR runs using the default script engine ( note: it's recommended the cscript.exe script engine that resides in the system32 directory ).
+The software License Manager ( ```slmgr.vbs``` ) is a Visual Basic script used to configure and retrieve Volume 	Activation information. The script can be run locally or remotely on the target computer, using the Windows-based script host ( ```wscript.exe``` ) or the command-based script host ( ```cscript.exe``` ), and administrators can specify which script engine to use. If no script engine is specified, SLMGR runs using the default script engine ( note: it's recommended the cscript.exe script engine that resides in the system32 directory ).
 The Software Licensing Service must be restarted for any changes to take effect. To restart it, can be used the Microsoft Management Console ( MMC ) Services or running the following command:
 
 ```net stop sppsvc && net start sppsvc```
 
-The _SLMGR_ requires at least one parameter. If the script is run without any parameters, it displays Help 	information. The general syntax of _slmgr.vbs_ is as follows ( using the _cscript.exe_ as the script engine ):
+The _SLMGR_ requires at least one parameter. If the script is run without any parameters, it displays Help 	information. The general syntax of ```slmgr.vbs``` is as follows ( using the ```cscript.exe``` as the script engine ):
 
 ```
 cscript slmgr.vbs /parameter
@@ -57,10 +59,10 @@ Following tables lists _SLMGR_ more relevant options and a brief description of 
     </colgroup>
     <thead><tr><th>Global options</th><th>Description</th></tr></thead>
     <tbody>
-        <tr>
+         <tr>
             <td>/ipk <<i>ProductKey</i>></td>
             <td>Attempts to install a 5×5 <i>ProductKey</i> for Windows or other application identified by the <i>ProductKey</i>. If the key is valid, this is installed. If a key is already installed, it's silently replaced.</td>
-        </tr>
+         </tr>
          <tr>
             <td>/ato [<i>ActivationID</i>]</td>
             <td>Prompts Windows to attempt online activation, for retail and volume systems with KMS host key. Specifying the <i>ActivationID</i> parameter isolates the effects of the option to the edition associated with that value.</td>
@@ -87,13 +89,13 @@ Following tables lists _SLMGR_ more relevant options and a brief description of 
     </colgroup>
     <thead><tr><th>Advanced options</th><th>Description</th></tr></thead>
     <tbody>
-        <tr>
+         <tr>
             <td>/cpky</td>
             <td>Some servicing operations require the product key to be available in the registry during Out-of-Box Experience ( OOBE ) operations. So this option removes the product key from the registry to prevent from being stolen by malicious code.</td>
-        </tr>
+         </tr>
          <tr>
-            <td>/ilc <<i>licensefile</i>></td>
-            <td>Installs the <i>licensefile</i> specified by the required parameter.</td>
+            <td>/ilc <<i>LicenseFile</i>></td>
+            <td>Installs the <i>LicenseFile</i> specified by the required parameter.</td>
          </tr>
          <tr>
             <td>/rilc</td>
@@ -133,10 +135,10 @@ Following tables lists _SLMGR_ more relevant options and a brief description of 
     </colgroup>
     <thead><tr><th>KMS client options</th><th>Description</th></tr></thead>
     <tbody>
-        <tr>
+         <tr>
             <td>/skms <<i>Name</i>[:<i>Port</i>] | : <i>port</i>> [<i>ActivationID</i>]</td>
             <td>Specifies the name and the port of the KMS host computer to contact. Setting this value disables auto-detection of the KMS host. If the KMS host uses IPv6 only, the address must be specified in the format [<i>hostname</i>]:<i>port</i>.</td>
-        </tr>
+         </tr>
          <tr>
             <td>/skms-domain <<i>FQDN</i>> [<i>ActivationID</i>]</td>
             <td>Sets the specific DNS domain in which all KMS SRV records can be found. This setting has no effect if the specific single KMS host is set with the /skms option. Use this option, especially in disjoint namespace environments, to force KMS to ignore the DNS suffix search list and look for KMS host records in the specified DNS domain instead. </td>
@@ -149,7 +151,6 @@ Following tables lists _SLMGR_ more relevant options and a brief description of 
             <td>/skhc</td>
             <td>Enables KMS host caching ( default ), which blocks the use of DNS priority and weight after the initial discovery of a working KMS host. If the system can no longer contact the working KMS host, discovery will be attempted again.</td>
          </tr>
-         </tr>
          <tr>
             <td>/ckhc</td>
             <td>Disables KMS host caching. This setting instructs the client to use DNS auto-discovery each time it attempts KMS activation ( recommended when using priority and weight ).</td>
@@ -157,7 +158,6 @@ Following tables lists _SLMGR_ more relevant options and a brief description of 
          <tr>
             <td>/sai <<i>ActivationInterval</i>></td>
             <td>Changes how often a KMS client attempts to activate itself when it cannot find a KMS host. Replace <i>ActivationInterval</i> with a number of minutes between 15 minutes an 30 days. The default setting is 120.</td>
-         </tr>
          </tr>
          <tr>
             <td>/sri <<i>RenewalInterval</i>></td>
@@ -167,21 +167,17 @@ Following tables lists _SLMGR_ more relevant options and a brief description of 
             <td>/sprt <<i>PortNumber</i>></td>
             <td>Sets the TCP communications port on a KMS host. It replaces PortNumber with the TCP port number to use. The default setting is 1688.</td>
          </tr>
-         </tr>
          <tr>
             <td>/sdns</td>
             <td>Enables automatic DNS publishing by the KMS host.</td>
-         </tr>
          </tr>
          <tr>
             <td>/cdns</td>
             <td>Disables automatic DNS publishing by a KMS host.</td>
          </tr>
-         </tr>
          <tr>
             <td>/spri</td>
             <td>Sets the priority of KMS host processes to <i>Normal</i>.</td>
-         </tr>
          </tr>
          <tr>
             <td>/cpri</td>
@@ -190,8 +186,305 @@ Following tables lists _SLMGR_ more relevant options and a brief description of 
          <tr>
             <td>/act-type [<i>ActivationType</i>] [<i>ActivationID<i/>]</td>
             <td>Sets a value in the registry that limits volume activation to a single type. <i>ActivationType</i> 1 limits activation to active directory only; 2 limits it to KMS activation; 3 to token-based activation. The 0 option allows any activation type and is the default value.</td>
+         </tr>
     </tbody>
 </table>
 
-The Office Software Protection Platform script ( _ospp.vbs_ ) can help you to configure and test volume license editions of Office client products.
-You must open a command prompt by using administrator permissions and navigate to the folder that contains the 	script. The script is located in the folder of Office installation ( _\Office14_ for Office 2010, _\Office15_ for Office 2013, _\Office16_ for Office 2016 ):
+The Office Software Protection Platform script ( ```ospp.vbs``` ) can help you to configure and test volume license editions of Office client products.
+You must open a command prompt by using administrator permissions and navigate to the folder that contains the 	script. The script is located in the folder of Office installation ( ```\Office14``` for Office 2010, ```\Office15``` for Office 2013, ```\Office16``` for Office 2016 ):
+
+```%installdir%\Program Files\Microsoft Office\Office15```.
+
+If you are running 32-bit Office on a 64-bit operating system, the script is located in the folder:
+
+```%installdir%\Program Files (x86)\Microsoft Office\Office15```.
+
+Running _OSPP_ requires the ```cscript.exe``` script engine. To see the Help file, type the following command, and then press ENTER:
+
+```cscript ospp.vbs /?```.
+
+The general syntax is as follows:
+
+```cscript ospp.vbs [Option:Value] [ComputerName] [User] [Password]```,
+
+where command line options are:
+```
+[Option:Value]  Specifies the option and Value to use to activate a product, install or uninstall a product key, install and display license information, set KMS host name and port, and remove KMS host. The options and values are listed in the tables below.
+[ComputerName]  Name of the remote computer. If a computer name is not provided, the local computer is used.
+[User]          Account that has the required permission on the remote computer.
+[Password]      Password for the account. If a user account and password are not provided, the current credentials are used.
+```
+
+<table width="750" cellspacing="0" cellpadding="0">
+    <colgroup>
+       <col span="1" width="250">
+       <col span="1" width="450">
+    </colgroup>
+    <thead><tr><th>Global options</th><th>Description</th></tr></thead>
+    <tbody>
+         <tr>
+            <td>/act</td>
+            <td>Activates installed Office product keys.</td>
+         </tr>
+         <tr>
+            <td>/inpkey:<<i>ProductKey</i>></td>
+            <td>Installs a <i>ProductKey</i> ( replaces existing key ) with a user-provided <i>ProductKey</i>.</td>
+         </tr>
+         <tr>
+            <td>/unpkey:<<i>ProductKey</i>></td>
+            <td>Uninstalls an installed <i>ProductKey</i> with the last five digits of the <i>ProductKey</i> to uninstall ( as displayed by the /dstatus option ).</td>
+         </tr>
+         <tr>
+            <td>/inslic:<<i>LicenseFile</i>></td>
+            <td>Installs a <i>LicenseFile</i> with user-provided path of the .xrm-ms license.</td>
+         </tr>
+         <tr>
+            <td>/dstatus</td>
+            <td>Displays license information for installed product keys.</td>
+         </tr>
+         <tr>
+            <td>/dstatusall</td>
+            <td>Displays license information for all installed licenses.</td>
+         </tr>
+         <tr>
+            <td>/dhistoryacterr</td>
+            <td>Displays the failure history for MAK / Retail activation.</td>
+         </tr>
+         <tr>
+            <td>/dinstid</td>
+            <td>Displays Installation ID for offline activation.</td>
+         </tr>
+         <tr>
+            <td>/actcid:<<i>ConfirmationID</i>></td>
+            <td>Activates product with user-provided <i>ConfirmationID</i>.</td>
+         </tr>
+         <tr>
+            <td>/rearm</td>
+            <td>Resets the licensing status for all installed Office product keys.</td>
+         </tr>
+         <tr>
+            <td>/rearm:<<i>ApplicationID</i>></td>
+            <td>Resets the licensing status for an Office license with a user-provided <i>SKUID</i> value. Use this option with the <i>SKUID</i> value specified by using the /dstatus option if you have run out of rearms and have activated Office through KMS or Active Directory-based activation to gain an additional rearm.</td>
+         </tr>
+         <tr>
+            <td>/ddescr:<<i>ErrorCode</i>></td>
+            <td>Displays the description for a user-provided <i>ErrorCode</i>.</td>
+         </tr>
+    </tbody>
+</table>
+
+<table width="750" cellspacing="0" cellpadding="0">
+    <colgroup>
+       <col span="1" width="250">
+       <col span="1" width="450">
+    </colgroup>
+    <thead><tr><th>KMS client options</th><th>Description</th></tr></thead>
+    <tbody>
+         <tr>
+            <td>/dhistorykms</td>
+            <td>Displays KMS client activation history.</td>
+         </tr>
+         <tr>
+            <td>/dcmid</td>
+            <td>Displays KMS client computer ID ( CMID )</td>
+         </tr>
+         <tr>
+            <td>/sethst:<<i>HostName</i>></td>
+            <td>Sets a KMS host name with a user-provided <i>HostName</i>.</td>
+         </tr>
+         <tr>
+            <td>/setprt:<<i>Port</i>></td>
+            <td>Sets a KMS port with a user-provided <i>Port</i> number.</td>
+         </tr>
+         <tr>
+            <td>/remhst</td>
+            <td>Removes KMS hostname ( sets port to default ).</td>
+         </tr>
+         <tr>
+            <td>/cachst:<<i>Value</i>></td>
+            <td>Allows or denies KMS host caching. Parameter <i>Value</i> can be TRUE or FALSE.</td>
+         </tr>
+         <tr>
+            <td>/actype:<<i>Value</i>></td>
+            <td>( Windows 8 and later only ) Sets volume activation type. Parameter <i>Value</i> can be: 1 ( for Active Directory-based ), 2 ( for KMS ), 0 ( for both ).</td>
+         </tr>
+         <tr>
+            <td>/skms-domain:<<i>Value</i>></td>
+            <td>( Windows 8 and later only ) Sets the specific DNS domain in which all KMS SRV records can be found. This setting has no effect if the specific single KMS host is set by the /sethst option. Parameter <i>Value</i> is the Fully Qualified Domain Name ( FQDN ).</td>
+         </tr>
+         <tr>
+            <td>/ckms-domain</td>
+            <td>( Windows 8 and later only ) Clears the specific DNS domain in which all KMS SRV records can be found. The specific KMS host is used if it is set by the /sethst option. Otherwise, auto-discovery of the KMS host is used.</td>
+         </tr>
+    </tbody>
+</table>
+
+## py-kms Usage
+
+#### _How to run server.py manually_.
+***
+A Linux user with ```ifconfig``` command can get his KMS IP.
+```
+user@user ~ $ ifconfig
+eth0    Link encap: Ethernet HWaddr xx:xx:xx:xx.....
+	inet addr: 192.168.1.102 Bcast 192.168.1.255 Mask: 255.255.255.0
+	UP BROADCAST RUNNING MULTICAST MTU:1500 Metric:1
+	RX Packets: 6 errors: 0 dropped, etc.. 0
+	TX packets: 3 errors:0, etc.. 0
+	colisions: 0 txqueuelen: 1000
+	RX bytes: 1020 TX Bytes: 708
+
+lo      Link encap: Local Loopback
+        inet addr: 127.0.0.1 Mask 255.0.0.0
+	UP Loopback running MTU: 65536 Metric: 1
+	RX packets 4: errors: 0 etc 0
+	TX packets 4: errors: 0 etc 0
+```
+In the example above is 192.168.1.102, so is valid:
+
+```user@user ~/path/to/folder/py-kms $ python server.py 192.168.1.102 1688```
+
+To stop _server.py_, in the same bash window where code running, more simply press CTRL+C.
+Alternatively use ```kill <pid>``` command ( you can type ```ps aux``` first and have the process <pid> ) or ```killall <name_of_server>``` in a new bash window.
+
+Windows users........TO COMPLETE !
+
+#### _How to run server.py automatically at start_.
+***
+TO COMPLETE !
+
+#### _server.py Options_.
+***
+Follows a list of usable parameters:
+
+        ip <IPADDRESS>	
+                Instructs py-kms to listen on IPADDRESS ( can be an hostname too ). If this option is 
+                not specified, IPADDRESS 0.0.0.0 is used.
+
+        port <PORT>
+                Define TCP PORT the KMS service is listening on. Default is 1688.
+
+        -e or --epid <EPID>
+                Use EPID as Windows EPID. 
+                Enhanced Privacy ID ( EPID ) is a cryptographic scheme for providing anonymous signatures. 
+                If no EPID is specified, a random EPID will be generated.
+
+        -l or --lcid <LCID>
+                Do not randomize the locale ID part of the EPID and use LCID instead.
+                The Language Code Identifier ( LCID ) describes localizable information in Windows.
+                This structure is used to identify specific languages for the purpose of customizing 
+                software for particular languages and cultures. For example, it can specify the way dates, 
+                times, and numbers are formatted as strings. It can also specify paper sizes and
+                preferred sort order based on language elements.
+                The LCID must be specified as a decimal number ( example: 1049 for "Russian - Russia" ). 
+                By default py-kms generates a valid locale ID but this may lead to a value which is 
+                unlikely to occur in your country. You may want to select the locale ID of your country instead. 
+                See
+			https://msdn.microsoft.com/en-us/library/cc233982.aspx 
+                for a list of valid LCIDs. Note that some of them are not recognized by .NET Framework 4.0. 
+                If an EPID is manually specified, this setting is ignored. 
+                Default is a fixed LCID of 1033 ( English - US ). 
+
+        -w or --hwid <HWID>
+                Use specified HWID for all products. 
+                Hardware Identification is a security measure used by Microsoft upon the activation of 
+                the Windows operating system. As part of the Product Activation system, a unique
+                HWID number is generated when the operating system is first installed. The HWID identifies 
+                the hardware components that the system is utilizing, and this number is communicated to Microsoft.
+                Every 10 days and at every reboot the operating system will generate another HWID number and 
+                compare it to the original to make sure that the operating system is still running on the same device.
+                If the two HWID numbers differ too much then the operating system will shut down until Microsoft
+                reactivates the product. The theory behind HWID is to ensure that the operating system is not being 
+                used on any device other than the one for which it was purchased and registered. 
+
+                HWID must be an 16-character string of hex characters that are interpreted as a series of 8 bytes 
+                ( big endian ). Default is "364F463A8863D35F". To auto generate the HWID, type "random".
+
+        -c or --client-count <CLIENTCOUNT>
+                Use this flag to specify the current CLIENTCOUNT. Default is 26. Remember that a number >25 is 
+                required to enable activation.
+
+        -a or --activation-interval <ACTIVATIONINTERVAL>
+                Instructs clients to retry activation every ACTIVATIONINTERVAL minutes if it was unsuccessful, 
+                e.g. because it could not reach the server. The default is 120 minutes ( 2 hours ). 
+
+        -r or --renewal-interval <RENEWALINTERVAL>
+                Instructs clients to renew activation every RENEWALINTERVAL minutes. 
+                The default is 10080 minutes ( 7 days ).
+
+        -s or --sqlite
+                Use this option to store request information from unique clients in an SQLite database.
+
+        -v or --loglevel <{CRITICAL, ERROR, WARNING, INFO, DEBUG}>
+                Activate verbose logging. Use this flag to set a loglevel. The default is ERROR.
+
+                ( example: user@user ~/path/to/folder/py-kms $ python server.py -v INFO 
+                  produces in "pykms_server.log" these initial messages:
+                          Mon, 12 Jun 2017 22:09:00 INFO     TCP server listening at 0.0.0.0 on port 1688.
+			  Mon, 12 Jun 2017 22:09:00 INFO     HWID: 364F463A8863D35F )
+
+        -f of --logfile <LOGFILE>
+                Create a "LOGFILE.log" logging file. The default is named "pykms_server.log"
+
+                ( example: user@user ~/path/to/folder/py-kms $ python server.py 192.168.1.102 8080 -f ~/path/to/folder
+                                     /py-kms/newfile.log -v INFO -w random
+                  produces in "newfile.log" these initial messages:
+			  Mon, 12 Jun 2017 22:09:00 INFO     TCP server listening at 192.168.1.102 on port 8080.
+			  Mon, 12 Jun 2017 22:09:00 INFO     HWID: 58C4F4E53AE14224 )
+
+#### _client.py Options_.
+***
+If something does not work, it may have the cause that _py-kms_ server does not work correctly. You can test this with the KMS client _client.py_, running on the same machine where you started _server.py_. 
+For example ( in separated bash windows ) run these commands:
+```
+user@user ~/path/to/folder/py-kms $ python server.py -v DEBUG
+user@user ~/path/to/folder/py-kms $ python client.py 0.0.0.0 1688 -v DEBUG
+```
+or if you want better specify:
+```
+user@user ~/path/to/folder/py-kms $ python server.py 192.168.1.102 1688 -v DEBUG
+user@user ~/path/to/folder/py-kms $ python client.py 192.168.1.102 1688 -v DEBUG
+```
+You can also put further parameters as defined below:
+
+        ip <IPADDRESS>
+                Define IPADDRESS ( or hostname ) of py-kms' KMS Server. This parameter is always required.
+
+        port <PORT>
+                Define TCP PORT the KMS service is listening on. Default is 1688.
+
+        -m or --mode <PRODUCTNAME>
+                Use this flag to manually specify a Microsoft PRODUCTNAME for testing the KMS server. 
+                The default is Windows81.
+
+        -c or --cmid <CMID>
+                Use this flag to manually specify a CMID to use. If no CMID is specified, a random one 
+                will be generated.
+                The Microsoft KMS host machine identifies KMS clients with a unique Client Machine ID 
+                ( CMID,   example: ae3a27d1-b73a-4734-9878-70c949815218 ). For a KMS client to successfully 
+                activate, the KMS server needs to meet a threshold, which is a minimum count for KMS clients.
+                Once a KMS server records a count which meets or exceeds threshold, KMS clients will begin to 
+                activate successfully. Each unique CMID recorded by KMS server adds towards the count threshold
+                for KMS clients. This are retained by the KMS server for a maximum of 30 days after the 
+                last activation request with that CMID. Note that duplicate CMID only impacts on KMS server 
+                machine count of client machines. Once KMS server meets minimum threshold, KMS clients will 
+                activate regardless of CMID being unique for a subset of specific machines or not.
+
+        -n or --name <MACHINENAME>
+                Use this flag to manually specify an ASCII MACHINENAME to use. If no MACHINENAME is specified 
+                a random one will be generated.
+
+        -v or --loglevel <{CRITICAL, ERROR, WARNING, INFO, DEBUG}>
+                Activate verbose logging. Use this flag to set a loglevel. The default is ERROR.
+
+        -f of --logfile <LOGFILE>
+                Create a "LOGFILE.log" logging file. The default is named "pykms_client.log".
+
+## Supported Products
+Note that it is possible to activate all versions in the VL ( Volume License ) channel, so long as you provide the proper key to let Windows know that it should be activating against a KMS server. KMS activation can't be used for Retail channel products, however you can install a VL product key specific to your edition of Windows even if it was installed as Retail. This effectively converts Retail installation to VL channel and will allow you to activate from a KMS server. This is not valid for Office's products, so Office, Project and Visio must be volume license 	versions. Newer version may work as long as the KMS protocol does not change. 
+
+## References
+* <sup>[1]</sup> http://forums.mydigitallife.info/threads/50234-Emulated-KMS-Servers-on-non-Windows-platforms
+* <sup>[2]</sup> https://github.com/myanaloglife/py-kms
+* <sup>[3]</sup> https://github.com/CNMan/balala/blob/master/pkconfig.csv
+* <sup>[4]</sup> https://github.com/Wind4/vlmcsd
