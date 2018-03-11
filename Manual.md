@@ -1,6 +1,6 @@
 ## Understanding Key Management Service
-KMS activates Microsoft products on a local network, eliminating the need for individual computers to connect to Microsoft. To do this, KMS uses a client – server topology. KMS client locate KMS server by using DNS or a static configuration, then contact it by using Remote Procedure Call ( RPC ) and tries to activate against it.
-KMS can activate both physical computers and virtual machines, but a network must meet or exceed the activation threshold ( minimum number of computers that KMS requires ). For activation, KMS clients on the network need to install a KMS client key ( General Volume License Key, GVLK ), so the product no longer asks Microsoft server but a user-defined server ( the KMS server ) which usually resides in a company’s intranet.
+KMS activates Microsoft products on a local network, eliminating the need for individual computers to connect to Microsoft. To do this, KMS uses a client–server topology. KMS client locate KMS server by using DNS or a static configuration, then contact it by using Remote Procedure Call ( RPC ) and tries to activate against it.
+KMS can activate both physical computers and virtual machines, but a network must meet or exceed the activation threshold ( minimum number of computers that KMS requires ). For activation, KMS clients on the network need to install a KMS client key ( General Volume License Key, GVLK ), so the product no longer asks Microsoft server but a user–defined server ( the KMS server ) which usually resides in a company’s intranet.
 	
 _py-kms_ is a free open source KMS server emulator written in python, while Microsoft gives their KMS server only to corporations that signed a Select contract. Furthermore _py-kms_ never refuses activation since is without 	restrictions, while the Microsoft KMS server only activates the products the customer has paid for.
 
@@ -325,7 +325,7 @@ where command line options are:
 
 #### _How to run server.py manually_.
 ***
-A Linux user with ```ifconfig``` command can get his KMS IP.
+A Linux user with ```ifconfig``` command can get his KMS IP ( Windows users can try ```ipconfig /all```).
 ```
 user@user ~ $ ifconfig
 eth0    Link encap: Ethernet HWaddr xx:xx:xx:xx.....
@@ -349,11 +349,57 @@ In the example above is 192.168.1.102, so is valid:
 To stop _server.py_, in the same bash window where code running, more simply press CTRL+C.
 Alternatively use ```kill <pid>``` command ( you can type ```ps aux``` first and have the process <pid> ) or ```killall <name_of_server>``` in a new bash window.
 
-Windows users........TO COMPLETE !
-
 #### _How to run server.py automatically at start_.
 ***
-TO COMPLETE !
+If you are running a Linux OS that is using Upstart, you can simply manage a Daemon that runs as a background process.
+
+```sudo nano /etc/init/TheNameOfYourDaemon.conf```
+
+Then add the following and save file:
+```
+description "My Daemon Job"
+author "Your Name"
+start on runlevel [2345]
+stop on runlevel [!2345]
+    
+pre-start script
+  echo "[`date`] My Daemon Starting" >> /var/log/TheNameOfYourDaemonJobLog.log
+end script
+
+respawn
+exec /usr/bin/python /opt/my_service.py
+```
+Confirm that it looks ok with: 
+
+```init-checkconf /etc/init/TheNameOfYourDaemon.conf```.
+
+Now reboot the machine ```sudo reboot``` and when you boot up your system, you can see the log file stating that your Daemon is running :
+
+```cat  /var/log/TheNameOfYourDaemonJobLog.log```.
+
+Finally a few commands useful for the status of your Daemon:
+
+    - restart --> this will stop, then start a service: ```sudo service TheNameOfYourDaemonrestart restart```
+    - start   --> this will start a service, if it's not running: ```sudo service TheNameOfYourDaemonstart start```
+    - stop    --> this will stop a service, if it's running: ```sudo service TheNameOfYourDaemonstop stop```
+    - status  --> this will display the status of a service: ```sudo service TheNameOfYourDaemonstatus status```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #### _server.py Options_.
 ***
