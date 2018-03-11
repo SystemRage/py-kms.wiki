@@ -351,55 +351,81 @@ Alternatively use ```kill <pid>``` command ( you can type ```ps aux``` first and
 
 #### _How to run server.py automatically at start_.
 ***
-If you are running a Linux OS that is using Upstart, you can simply manage a Daemon that runs as a background process.
+If you are running a Linux distro that is using ```upstart```, you can simply manage a daemon that runs as a background process.
 
-```sudo nano /etc/init/TheNameOfYourDaemon.conf```
+```sudo nano /etc/init/py-kms.conf```
 
-Then add the following and save file:
+Then add the following ( changing where necessary ) and save file:
 ```
-description "My Daemon Job"
-author "Your Name"
+description "py-kms"
+author "myanaloglife"
+env PYTHON_HOME=/<dir>
+env PATH=$PYTHON_HOME:$PATH
 start on runlevel [2345]
-stop on runlevel [!2345]
-    
-pre-start script
-  echo "[`date`] My Daemon Starting" >> /var/log/TheNameOfYourDaemonJobLog.log
-end script
-
+stop on runlevel [016]
+chdir /home/user/path/to/py-kms
+exec $PYTHON_HOME/bin/python server.py <server address> <server port> -v DEBUG --logfile /var/log/py-kms_server.log
 respawn
-exec /usr/bin/python /opt/my_service.py
 ```
-Confirm that it looks ok with: 
+Confirm that it looks ok with: ```init-checkconf /etc/init/py-kms.conf``` and reload configuration: ```initctl reload-configuration```
 
-```init-checkconf /etc/init/TheNameOfYourDaemon.conf```.
+Now reboot the machine ```sudo reboot``` and when you boot up your system, you can see the log file stating that your daemon is running :
 
-Now reboot the machine ```sudo reboot``` and when you boot up your system, you can see the log file stating that your Daemon is running :
+```cat  /var/log/py-kms_server.log```.
 
-```cat  /var/log/TheNameOfYourDaemonJobLog.log```.
+Finally a few commands useful for the status of your daemon:
+* restart --> this will stop, then start a service: ```sudo service py-kms restart```
+* start   --> this will start a service, if it's not running: ```sudo service py-kms start```
+* stop    --> this will stop a service, if it's running: ```sudo service py-kms stop```
+* status  --> this will display the status of a service: ```sudo service py-kms status```
 
-Finally a few commands useful for the status of your Daemon:
+According to OS that you are running, you can also create a daemon with ```systemd``` or ```SysV```.
 
-    - restart --> this will stop, then start a service: ```sudo service TheNameOfYourDaemonrestart restart```
-    - start   --> this will start a service, if it's not running: ```sudo service TheNameOfYourDaemonstart start```
-    - stop    --> this will stop a service, if it's running: ```sudo service TheNameOfYourDaemonstop stop```
-    - status  --> this will display the status of a service: ```sudo service TheNameOfYourDaemonstatus status```
+If you are using Windows, to run _server.py_ as service you need to install [pywin32](https://sourceforge.net/projects/pywin32/) then you can create a file for example named _kms-winservice.py_ and put into it this code:
 
+```
+import win32serviceutil
+import win32service
+import win32event
+import servicemanager
+import socket
+import subprocess
 
+class AppServerSvc (win32serviceutil.ServiceFramework):
+    _svc_name_ = "py-kms"
+    _svc_display_name_ = "py-kms"
+    _proc = None
+    _cmd = ["C:\Windows\Python27\python.exe", "C:\Windows\Python27\py-kms\server.py"]
 
+    def __init__(self,args):
+        win32serviceutil.ServiceFramework.__init__(self,args)
+        self.hWaitStop = win32event.CreateEvent(None,0,0,None)
+        socket.setdefaulttimeout(60)
 
+    def SvcStop(self):
+        self.killproc()
+        self.ReportServiceStatus(win32service.SERVICE_STOP_PENDING)
+        win32event.SetEvent(self.hWaitStop)
 
+    def SvcDoRun(self):
+        servicemanager.LogMsg(servicemanager.EVENTLOG_INFORMATION_TYPE,
+                              servicemanager.PYS_SERVICE_STARTED,
+                              (self._svc_name_,''))
+        self.main()
 
+    def main(self):
+        self._proc = subprocess.Popen(self._cmd)
+        self._proc.wait()
 
+    def killproc(self):
+        self._proc.kill()
 
-
-
-
-
-
-
-
-
-
+if __name__ == '__main__':
+    win32serviceutil.HandleCommandLine(AppServerSvc)
+```
+Now in a command prompt type ```C:\Windows\Python27\python.exe kms-winservice.py install``` to install the service.
+Display all the services with ```services.msc``` and find the service associated with _py-kms_, changing startup type from "manual" to "auto". Finally "Start" the service.
+If this approach fails, you can try to use the [Non-Sucking Service Manager](https://nssm.cc/) or Task Scheduler as described [here](https://blogs.esri.com/esri/arcgis/2013/07/30/scheduling-a-scrip/).
 
 #### _server.py Options_.
 ***
@@ -546,8 +572,8 @@ Briefly the product asks for a key during installation, so it needs to enter the
 3. Set connection parameters.
 4. Try online activation, but... if that fails with error ```0xC004F074``` you’ll most likely have to configure your firewall that it accepts incoming connections on TCP port 1688.
 So for Linux users ( server-side with server.py running ): ```sudo ufw allow 1688``` ( to remove this rule ```sudo ufw delete allow 1688``` )
-5. Attempt online activation  ( with now firewall enabled ). 
-6. View license informations ( if you want, it's facoltative ).
+5. Attempt online activation  ( with now traffic on 1688 enabled ). 
+6. View license informations ( facoltative ).
 
 #### _Office_
 ***
@@ -565,7 +591,7 @@ Note that you’ll have to install a volume license ( VL ) version of Office. Of
 1. As you can see, running ```/dstatus```, my Office is expiring ( 14 days remaining ).
 2. Only for example, let's go to uninstall this product.
 3. This is confirmed running ```/dstatus``` again.
-4. Now i put my product's GVLK ( and you yours ).
+4. Now i put my product's GVLK ( and you your key ).
 5. Set the connection parameter KMS server address.
 6. Set the connection parameter KMS server port.
 7. Activate installed Office product key.
