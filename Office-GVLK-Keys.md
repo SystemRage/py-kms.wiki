@@ -6,20 +6,20 @@
     </colgroup>
     <thead><tr><th>Product</th><th>GVLK</th></tr></thead>
     <tbody>
-         <tr><td>Office Professional Plus 2016</td><td>XQNVK-8JYDB-WJ9W3-YJ8YR-WFG99</td></tr>
-         <tr><td>Office Standard 2016</td><td>JNRGM-WHDWX-FJJG3-K47QV-DRTFM</td></tr>
+         <tr><td>Professional Plus 2016</td><td>XQNVK-8JYDB-WJ9W3-YJ8YR-WFG99</td></tr>
+         <tr><td>Standard 2016</td><td>JNRGM-WHDWX-FJJG3-K47QV-DRTFM</td></tr>
          <tr><td>Project Professional 2016</td><td>YG9NW-3K39V-2T3HJ-93F3Q-G83KT</td></tr>
-         <tr><td>Project Professional 2016 C2R</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Project Professional 2016 [C2R]</td><td>WGT24-HCNMF-FQ7XH-6M8K7-DRTW9</td></tr>
          <tr><td>Project Standard 2016</td><td>GNFHQ-F6YQM-KQDGJ-327XX-KQBVC</td></tr>
-         <tr><td>Project Standard 2016 C2R</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Project Standard 2016 [C2R]</td><td>D8NRQ-JTYM3-7J2DX-646CT-6836M</td></tr>
          <tr><td>Visio Professional 2016</td><td>PD3PC-RHNGV-FXJ29-8JK7D-RJRJK</td></tr>
-         <tr><td>Visio Professional 2016 C2R</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Visio Professional 2016 [C2R]</td><td>69WXN-MBYV6-22PQG-3WGHK-RM6XC</td></tr>
          <tr><td>Visio Standard 2016</td><td>7WHWN-4T7MP-G96JF-G33KR-W8GF4</td></tr>
-         <tr><td>Visio Standard 2016 C2R</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Visio Standard 2016 [C2R]</td><td>NY48V-PPYYH-3F4PX-XJRKJ-W4423</td></tr>
          <tr><td>Access 2016</td><td>GNH9Y-D2J4T-FJHGG-QRVH7-QPFDW</td></tr>
          <tr><td>Excel 2016</td><td>9C2PK-NWTVB-JMPW8-BFT28-7FTBF</td></tr>
-         <tr><td>Mondo 2016</td><td>?????-?????-?????-?????-?????</td></tr>
-         <tr><td>Mondo Retail 2016</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Mondo 2016</td><td>HFTND-W9MK4-8B7MJ-B6C4G-XQBR2</td></tr>
+         <tr><td>Mondo Retail 2016</td><td>DMTCJ-KNRKX-26982-JYCKT-P7KB6</td></tr>
          <tr><td>OneNote 2016</td><td>DR92N-9HTF2-97XKM-XW2WJ-XW3J6</td></tr>
          <tr><td>Outlook 2016</td><td>R69KK-NTPKF-7M3Q4-QYBHW-6MT9B</td></tr>
          <tr><td>PowerPoint 2016</td><td>J7MQP-HNJ4Y-WJ7YM-PFYGF-BY6C6</td></tr>
@@ -37,40 +37,40 @@
     </colgroup>
     <thead><tr><th>Product</th><th>GVLK</th></tr></thead>
     <tbody>
-         <tr><td>Office Professional Plus 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
-         <tr><td>Office Professional Plus 2013</td><td>YC7DK-G2NP3-2QQC3-J6H88-GVGXT</td></tr>
-         <tr><td>Office Standard 2013</td><td>KBKQT-2NMXY-JJWGP-M62JB-92CD4</td></tr>
-         <tr><td>Project Professional 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Professional Plus 2013 [Preview]</td><td>PGD67-JN23K-JGVWV-KTHP4-GXR9G</td></tr>
+         <tr><td>Professional Plus 2013</td><td>YC7DK-G2NP3-2QQC3-J6H88-GVGXT</td></tr>
+         <tr><td>Standard 2013</td><td>KBKQT-2NMXY-JJWGP-M62JB-92CD4</td></tr>
+         <tr><td>Project Professional 2013 [Preview]</td><td>NFKVM-DVG7F-TYWYR-3RPHY-F872K</td></tr>
          <tr><td>Project Professional 2013</td><td>FN8TT-7WMH6-2D4X9-M337T-2342K</td></tr>
-         <tr><td>Project Standard 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Project Standard 2013 [Preview]</td><td>N89QF-GGB8J-BKD28-C4V28-W4XTK</td></tr>
          <tr><td>Project Standard 2013</td><td>6NTH3-CW976-3G3Y2-JK3TX-8QHTT</td></tr>
-         <tr><td>Visio Professional 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Visio Professional 2013 [Preview]</td><td>B3C7Q-D6NH2-2VRFW-HHWDG-FVQB6</td></tr>
          <tr><td>Visio Professional 2013</td><td>C2FG9-N6J68-H8BTJ-BW3QX-RM3B3</td></tr>
-         <tr><td>Visio Standard 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Visio Standard 2013 [Preview]</td><td>9MKNF-J9XQ6-JV4XB-FJQPY-43F43</td></tr>
          <tr><td>Visio Standard 2013</td><td>J484Y-4NKBF-W2HMG-DBMJC-PGWR7</td></tr>
-         <tr><td>Access 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Access 2013 [Preview]</td><td>DJBH8-RGN7Q-836KD-DMP3M-DM9MF</td></tr>
          <tr><td>Access 2013</td><td>NG2JY-H4JBT-HQXYP-78QH9-4JM2D</td></tr>
-         <tr><td>Excel 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Excel 2013 [Preview]</td><td>Q3BNP-3WXDT-GG8HF-24KMW-HMDBK</td></tr>
          <tr><td>Excel 2013</td><td>VGPNG-Y7HQW-9RHP7-TKPV3-BG7GB</td></tr>
-         <tr><td>OneNote 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>OneNote 2013 [Preview]</td><td>VYNYX-8GPBC-7FQMD-D6B7B-7MDFD</td></tr>
          <tr><td>OneNote 2013</td><td>TGN6P-8MMBC-37P2F-XHXXK-P34VW</td></tr>
-         <tr><td>Outlook 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Outlook 2013 [Preview]</td><td>X2KNB-FRRG2-WXDPH-739DM-DM9RH</td></tr>
          <tr><td>Outlook 2013</td><td>QPN8Q-BJBTJ-334K3-93TGY-2PMBT</td></tr>
-         <tr><td>PowerPoint 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>PowerPoint 2013 [Preview]</td><td>B8CT8-BTNFQ-XQXBK-BFWV8-HMDFQ</td></tr>
          <tr><td>PowerPoint 2013</td><td>4NT99-8RJFH-Q2VDH-KYG2C-4RD4F</td></tr>
-         <tr><td>Publisher 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Publisher 2013 [Preview]</td><td>NB67P-J8XP4-XDK9B-V73VH-M4CKR</td></tr>
          <tr><td>Publisher 2013</td><td>PN2WF-29XG2-T9HJ7-JQPJR-FCXK4</td></tr>
-         <tr><td>InfoPath 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>InfoPath 2013 (Preview)</td><td>7KPJJ-N8TT7-CK3KR-QTV98-YPVXQ</td></tr>
          <tr><td>InfoPath 2013</td><td>DKT8B-N7VXH-D963P-Q4PHY-F8894</td></tr>
-         <tr><td>Lync 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Lync 2013 [Preview]</td><td>XNVD3-RYC7T-7R6BT-WX6CF-8BYH7</td></tr>
          <tr><td>Lync 2013</td><td>2MG3G-3BNTT-3MFW9-KDQW3-TCK7R</td></tr>
-         <tr><td>Word 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Word 2013 [Preview]</td><td>JBGD4-3JNG7-JWWGV-CR6TP-DC62Q</td></tr>
          <tr><td>Word 2013</td><td>6Q7VD-NX8JD-WJ2VH-88V73-4GBJ7</td></tr>
-         <tr><td>Mondo 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Mondo 2013 [Preview]</td><td>GCGCN-6FJRM-TR9Q3-BGMWJ-78KQV</td></tr>
          <tr><td>Mondo 2013</td><td>42QTK-RN8M7-J3C4G-BBGYM-88CYV</td></tr>
-         <tr><td>SharePoint Workspace (Groove) 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
-         <tr><td>SharePoint Workspace (Groove) 2013</td><td>?????-?????-?????-?????-?????</td></tr>
-         <tr><td>SharePoint Designer (Frontpage) 2013 Preview</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>SharePoint Workspace (Groove) 2013 [Preview]</td><td>WVCGG-NK4FG-7XKXM-BD4WF-3C624</td></tr>
+         <tr><td>SharePoint Workspace (Groove) 2013</td><td>H7R7V-WPNXQ-WCYYC-76BGV-VT7GH</td></tr>
+         <tr><td>SharePoint Designer (Frontpage) 2013 [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>SharePoint Designer (Frontpage) 2013</td><td>GYJRG-NMYMF-VGBM4-T3QD4-842DW</td></tr>
          <tr><td>Mondo 2013 Retail</td><td>?????-?????-?????-?????-?????</td></tr>
     </tbody>
@@ -84,8 +84,8 @@
     </colgroup>
     <thead><tr><th>Product</th><th>GVLK</th></tr></thead>
     <tbody>
-         <tr><td>Office Professional Plus 2010</td><td>VYBBJ-TRJPB-QFQRF-QFT4D-H3GVB</td></tr>
-         <tr><td>Office Standard 2010</td><td>V7QKV-4XVVR-XYV4D-F7DFM-8R6BM</td></tr>
+         <tr><td>Professional Plus 2010</td><td>VYBBJ-TRJPB-QFQRF-QFT4D-H3GVB</td></tr>
+         <tr><td>Standard 2010</td><td>V7QKV-4XVVR-XYV4D-F7DFM-8R6BM</td></tr>
          <tr><td>Project Professional 2010</td><td>YGX6F-PGV49-PGW3J-9BTGG-VHKC6</td></tr>
          <tr><td>Project Standard 2010</td><td>4HP3K-88W3F-W2K3D-6677X-F9PGB</td></tr>
          <tr><td>Visio Professional 2010</td><td>7MCW8-VRQVK-G677T-PDJCM-Q8TCP</td></tr>
