@@ -15,17 +15,17 @@ Welcome to the _py-kms_ wiki !!
         - [Windows](https://github.com/SystemRage/py-kms/wiki/Manual#windows)
         - [Office](https://github.com/SystemRage/py-kms/wiki/Manual#office)
     - [Supported Products](https://github.com/SystemRage/py-kms/wiki/Manual#supported-products)
-    - [References](https://github.com/SystemRage/py-kms/wiki/Manual#references)
+    - [Documentation](https://github.com/SystemRage/py-kms/wiki/Manual#documentation)
 
 ## GVLK Keys
 
 - [Windows GVLK Keys](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys)
+    - [Windows Server 2019](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-server-2019)
     - [Windows Server 2016](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-server-2016)
     - [Windows 10](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-10)
     - [Windows Server 2012 R2](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-server-2012-r2)
     - [Windows 8.1](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-81)
     - [Windows Server 2012](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-server-2012)
-    - [Windows Server 2010](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-server-2010)
     - [Windows 8](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-8)
     - [Windows Server 2008 R2](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-server-2008-r2)
     - [Windows 7](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-7)
@@ -34,6 +34,7 @@ Welcome to the _py-kms_ wiki !!
     - [Windows Previews](https://github.com/SystemRage/py-kms/wiki/Windows-GVLK-Keys#windows-previews)
 
 - [Office GVLK Keys](https://github.com/SystemRage/py-kms/wiki/Office-GVLK-Keys)
+    - [Office 2019](https://github.com/SystemRage/py-kms/wiki/Office-GVLK-Keys#office-2019)
     - [Office 2016](https://github.com/SystemRage/py-kms/wiki/Office-GVLK-Keys#office-2016)
     - [Office 2013](https://github.com/SystemRage/py-kms/wiki/Office-GVLK-Keys#office-2013)
     - [Office 2010](https://github.com/SystemRage/py-kms/wiki/Office-GVLK-Keys#office-2010)
