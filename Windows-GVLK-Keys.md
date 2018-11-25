@@ -243,27 +243,74 @@
     <tbody>
          <tr><td>Windows Server 2019 Datacenter [Preview]</td><td>6XBNX-4JQGW-QX6QG-74P76-72V67</td></tr>
          <tr><td>Windows Server 2019 Standard [Preview]</td><td>MFY9F-XBN2F-TYFMP-CCV49-RMYVH</td></tr>
-         <tr><td>Windows 8.1 Professional (Blue) [Preview]</td><td>MTWNQ-CKDHJ-3HXW9-Q2PFX-WB2HQ</td></tr>
-         <tr><td>Windows 8.x [Preview]</td><td>MPWP3-DXNP9-BRD79-W8WFP-3YFJ6</td></tr>
-         <tr><td>Windows 8.x ARM [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
-         <tr><td>Windows 8.1 Professional WMC [Preview]</td><td>NKPM6-TCVPT-3HRFX-Q4H9B-QJ34Y</td></tr>
-         <tr><td>Windows 8.1 Enterprise [Preview]</td><td>2MP7K-98NK8-WPVF3-Q2WDG-VMD98</td></tr>
-         <tr><td>Windows 8.1 Embedded Industry [Beta]</td><td>XY4TQ-CXNVJ-YCT73-HH6R7-R897X</td></tr>
-         <tr><td>Windows 8.1 Embedded Industry Automotive [Beta]</td><td>GN2X2-KXTK6-P92FR-VBB9G-PDJFP</td></tr>
-         <tr><td>Windows 8.1 Embedded Industry Enterprise [Beta]</td><td>XCNC9-BPK3C-KCCMD-FTDTC-KWY4G</td></tr>
-         <tr><td>Windows 8 Professional WMC [RC]</td><td>MY4N9-TGH34-4X4VY-8FG2T-RRDPV</td></tr>
-         <tr><td>Windows Server 2016 Datacenter [Preview]</td><td>VRDD2-NVGDP-K7QG8-69BR4-TVFHB</td></tr>
-         <tr><td>Windows 10 Professional [Preview]</td><td>XQHPH-N4D9W-M8P96-DPDFP-TMVPY</td></tr>
+         <tr><td>Windows 10 Home / Core [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Home / Core Country Specific [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Home / Core N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Home / Core Single Language [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Home / Core [Technical Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Education [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Education N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows 10 Enterprise [Preview]</td><td>QNMXX-GCD3W-TCCT4-872RV-G6P4J</td></tr>
-         <tr><td>Windows 10 Core ARM [Preview]</td><td>7NX88-X6YM3-9Q3YT-CCGBF-KBVQF</td></tr>
-         <tr><td>Windows 10 Core Connected [Preview]</td><td>DJMYQ-WN6HG-YJ2YX-82JDB-CWFCW</td></tr>
-         <tr><td>Windows 10 Core Connected N [Preview]</td><td>JQNT7-W63G4-WX4QX-RD9M9-6CPKM</td></tr>
-         <tr><td>Windows 10 Core Connected Single Language [Preview]</td><td>QQMNF-GPVQ6-BFXGG-GWRCX-7XKT7</td></tr>
-         <tr><td>Windows 10 Core Connected Country Specific [Preview]</td><td>FTNXM-J4RGP-MYQCV-RVM8R-TVH24</td></tr>
-         <tr><td>Windows 10 Professional S [Preview]</td><td>3NF4D-GF9GY-63VKH-QRC3V-7QW8P <br /> NFDD9-FX3VM-DYCKP-B8HT8-D9M2C</td></tr>
-         <tr><td>Windows 10 Professional S N [Preview]</td><td>KNDJ3-GVHWT-3TV4V-36K8Y-PR4PF <br /> 8Q36Y-N2F39-HRMHT-4XW33-TCQR4</td></tr>
-         <tr><td>Windows 10 Professional Student [Preview]</td><td>YNXW3-HV3VB-Y83VG-KPBXM-6VH3Q</td></tr>
-         <tr><td>Windows 10 Professional Student N [Preview]</td><td>8G9XJ-GN6PJ-GW787-MVV7G-GMR99</td></tr>
-         <tr><td>Windows Server HI / HI Core</td><td>7VX4N-3VDHQ-VYGHB-JXJVP-9QB26</td></tr>
+         <tr><td>Windows 10 Enterprise 2015 LTSB [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Enterprise 2015 LTSB N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Enterprise N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Professional N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 10 Professional [Preview]</td><td>XQHPH-N4D9W-M8P96-DPDFP-TMVPY</td></tr>
+         <tr><td>Windows 10 Professional WMC [Pre-Release]</td><td>NKPM6-TCVPT-3HRFX-Q4H9B-QJ34Y</td></tr>
+         <tr><td>Windows 10 IoT Core [Pre-Release]</td><td>7NX88-X6YM3-9Q3YT-CCGBF-KBVQF</td></tr>
+         <tr><td>Windows 10 Core Connected [Pre-Release]</td><td>DJMYQ-WN6HG-YJ2YX-82JDB-CWFCW</td></tr>
+         <tr><td>Windows 10 Core Connected N [Pre-Release]</td><td>JQNT7-W63G4-WX4QX-RD9M9-6CPKM</td></tr>
+         <tr><td>Windows 10 Core Connected Single Language [Pre-Release]</td><td>QQMNF-GPVQ6-BFXGG-GWRCX-7XKT7</td></tr>
+         <tr><td>Windows 10 Core Connected Country Specific [Pre-Release]</td><td>FTNXM-J4RGP-MYQCV-RVM8R-TVH24</td></tr>
+         <tr><td>Windows 10 Professional S [Pre-Release]</td><td>3NF4D-GF9GY-63VKH-QRC3V-7QW8P <br /> NFDD9-FX3VM-DYCKP-B8HT8-D9M2C</td></tr>
+         <tr><td>Windows 10 Professional S N [Pre-Release]</td><td>KNDJ3-GVHWT-3TV4V-36K8Y-PR4PF <br /> 8Q36Y-N2F39-HRMHT-4XW33-TCQR4</td></tr>
+         <tr><td>Windows 10 Professional Student [Pre-Release]</td><td>YNXW3-HV3VB-Y83VG-KPBXM-6VH3Q</td></tr>
+         <tr><td>Windows 10 Professional Student N [Pre-Release]</td><td>8G9XJ-GN6PJ-GW787-MVV7G-GMR99</td></tr>
+         <tr><td>Windows 10 PPIPro [Pre-Release (build 15063)]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 8 Core / Server 2012 [RC]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 8 Core / Server 2012 Country Specific [RC]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 8 Core / Server 2012 N [RC]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 8 Core / Server 2012 Single Language [RC]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 8 Core ARM64 [RC]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 8 Embedded Industry Professional [Beta]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 8 Embedded Industry Enterprise [Beta]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows 8.1 Enterprise [Preview]</td><td>2MP7K-98NK8-WPVF3-Q2WDG-VMD98</td></tr>
+         <tr><td>Windows 8.1 Professional (Blue) [Preview]</td><td>MTWNQ-CKDHJ-3HXW9-Q2PFX-WB2HQ</td></tr>
+         <tr><td>Windows 8 Professional WMC [RC]</td><td>MY4N9-TGH34-4X4VY-8FG2T-RRDPV</td></tr>
+         <tr><td>Windows 8.x [Preview]</td><td>MPWP3-DXNP9-BRD79-W8WFP-3YFJ6</td></tr>
+         <tr><td>Windows 8.x ARM64 [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Next Core Connected [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Next Core Connected N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Next Core Connected Country Specific [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Next Core Connected Single Language [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Next Professional Student [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Next Professional Student N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Next Embedded Industry Professional [Beta]</td><td>XY4TQ-CXNVJ-YCT73-HH6R7-R897X</td></tr>
+         <tr><td>Windows Next Embedded Industry Enterprise [Beta]</td><td>XCNC9-BPK3C-KCCMD-FTDTC-KWY4G</td></tr>
+         <tr><td>Windows Next Embedded Industry Automotive [Beta]</td><td>GN2X2-KXTK6-P92FR-VBB9G-PDJFP</td></tr>
+         <tr><td>Windows Server Next MultiPoint Standard [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Server Next MultiPoint Premium [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Server Next Enterprise [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Server Next Standard [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Server Next Web [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Server Next HPC Edition [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Server Next HI [Preview]</td><td>7VX4N-3VDHQ-VYGHB-JXJVP-9QB26</td></tr>
+         <tr><td>Enterprise ProdKey3 Win 9984 DLA/Bypass NQR Test</td><td>?????-?????-?????-?????-?????</td></tr>
+<tr><td>dddd</td><td>ssssss</td></tr>
+<tr><td>dddd</td><td>ssssss</td></tr>
+<tr><td>dddd</td><td>ssssss</td></tr>
+
+
+
+
+         
+         
+         
+         
+         
+         <tr><td>Windows Server 2016 Datacenter [Preview]</td><td>VRDD2-NVGDP-K7QG8-69BR4-TVFHB</td></tr>
+         
+         
+         <tr><td>Windows Server HI / HI Core</td><td></td></tr>
     </tbody>
 </table>
