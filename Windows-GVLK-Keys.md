@@ -55,21 +55,23 @@
          <tr><td>Windows 10 Enterprise for Remote Sessions</td><td>CPWHC-NT2C7-VYW78-DHDB2-PG3GK</td></tr>
          <tr><td>Windows 10 S (Lean)</td><td>NBTWJ-3DR69-3C4V8-C26MC-GQ9M6</td></tr>
          <tr><td>Windows 10 Professional</td><td>W269N-WFGWX-YVC9B-4J6C9-T83GX</td></tr>
-         <tr><td>Windows 10 Professional N</td><td>MH37W-N47XK-V7XM9-C7227-GCQG9</td></tr>
+         <tr><td>Windows 10 Professional N</td><td>MH37W-N47XK-V7XM9-C7227-GCQG9 <br /> HMNWJ-V69R6-B2CDC-8P7VT-2373K</td></tr>
          <tr><td>Windows 10 Professional Education</td><td>6TP4R-GNPTD-KYYHQ-7B7DP-J447Y</td></tr>
          <tr><td>Windows 10 Professional Education N</td><td>YVWGF-BXNMC-HTQYQ-CPQ99-66QFC</td></tr>
-         <tr><td>Windows 10 Education</td><td>NW6C2-QMPVW-D7KKK-3GKT6-VCFB2</td></tr>
-         <tr><td>Windows 10 Education N</td><td>2WH4N-8QGBV-H22JP-CT43Q-MDWWJ</td></tr>
-         <tr><td>Windows 10 Enterprise</td><td>NPPR9-FWDCX-D2C8J-H872K-2YT43</td></tr>
+         <tr><td>Windows 10 Education</td><td>NW6C2-QMPVW-D7KKK-3GKT6-VCFB2 <br /> F48BJ-8NX82-MRVY9-PF8BW-HMHY2</td></tr>
+         <tr><td>Windows 10 Education N</td><td>2WH4N-8QGBV-H22JP-CT43Q-MDWWJ <br /> PPWGW-8NW9C-J77Q9-8WHB9-QV64W</td></tr>
+         <tr><td>Windows 10 Enterprise</td><td>NPPR9-FWDCX-D2C8J-H872K-2YT43 <br /> 96YNV-9X4RP-2YYKB-RMQH4-6Q72D <br /> TN6CM-KCVXP-VVP8X-YVCF7-R9BDH <br /> 3PMKQ-YNVGT-HFJGG-2F4FQ-9D6T7</td></tr>
          <tr><td>Windows 10 Enterprise N</td><td>DPH2V-TTNVB-4X9Q3-TJR4H-KHJW4 <br /> WGGHN-J84D6-QYCPR-T7PJ7-X766F</td></tr>
+         <tr><td>Windows 10 Enterprise S</td><td>H76BG-QBNM7-73XY9-V6W2T-684BJ</td></tr>
+         <tr><td>Windows 10 Enterprise S N</td><td>X4R4B-NV6WD-PKTVK-F98BH-4C2J8</td></tr>
          <tr><td>Windows 10 Enterprise 2015 LTSB</td><td>WNMTR-4C88C-JK8YV-HQ7T2-76DF9</td></tr>
          <tr><td>Windows 10 Enterprise 2015 LTSB N</td><td>2F77B-TNFGY-69QQF-B8YKP-D69TJ <br /> RW7WN-FMT44-KRGBK-G44WK-QV7YK</td></tr>
          <tr><td>Windows 10 Enterprise 2016 LTSB</td><td>DCPHK-NFMTC-H88MJ-PFHPY-QJ4BJ</td></tr>
          <tr><td>Windows 10 Enterprise 2016 LTSB N</td><td>QFFDN-GRT3P-VKWWX-X7T3R-8B639</td></tr>
-         <tr><td>Windows 10 Home <br /> Windows 10 Core</td><td>TX9XD-98N7V-6WMQ6-BX7FG-H8Q99</td></tr>
-         <tr><td>Windows 10 Home N <br /> Windows 10 Core N</td><td>3KHY7-WNT83-DGQKR-F7HPR-844BM</td></tr>
-         <tr><td>Windows 10 Home Single Language <br /> Windows 10 Core Single Language</td><td>7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH</td></tr>
-         <tr><td>Windows 10 Home Country Specific <br /> Windows 10 Core Country Specific</td><td>PVMJN-6DFY6-9CCP6-7BKTT-D3WVR</td></tr>
+         <tr><td>Windows 10 Home <br /> Windows 10 Core</td><td>TX9XD-98N7V-6WMQ6-BX7FG-H8Q99 <br /> 33QT6-RCNYF-DXB4F-DGP7B-7MHX9</td></tr>
+         <tr><td>Windows 10 Home N <br /> Windows 10 Core N</td><td>3KHY7-WNT83-DGQKR-F7HPR-844BM <br /> CP4KF-NG6TC-9K6QF-P6GTT-H8RBM</td></tr>
+         <tr><td>Windows 10 Home Single Language <br /> Windows 10 Core Single Language</td><td>7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH <br /> 9HGRW-NH2CQ-XQHJD-YCRWB-6VJV7 <br /> 4NX46-6DHCG-MR3PH-9FMCX-3RQ3G</td></tr>
+         <tr><td>Windows 10 Home Country Specific <br /> Windows 10 Core Country Specific</td><td>PVMJN-6DFY6-9CCP6-7BKTT-D3WVR <br /> JN9HR-MH7K4-DBPDD-TFTXF-Q9MMF</td></tr>
     </tbody>
 </table>
 
@@ -99,8 +101,8 @@
          <tr><td>Windows 8.1 Professional</td><td>GCRJD-8NW9H-F2CDX-CCM8D-9D6T9</td></tr>
          <tr><td>Windows 8.1 Professional N</td><td>HMCNV-VVBFX-7HMBH-CTY9B-B4FXY</td></tr>
          <tr><td>Windows 8.1 Professional WMC</td><td>789NJ-TQK6T-6XTH8-J39CJ-J8D3P</td></tr>
-         <tr><td>Windows 8.1 Enterprise</td><td>MHF9N-XY6XB-WVXMC-BTDCT-MKKG7</td></tr>
-         <tr><td>Windows 8.1 Enterprise N</td><td>TT4HM-HN7YT-62K67-RGRQJ-JFFXW</td></tr>
+         <tr><td>Windows 8.1 Enterprise</td><td>MHF9N-XY6XB-WVXMC-BTDCT-MKKG7 <br /> FHQNR-XYXYC-8PMHT-TV4PH-DRQ3H</td></tr>
+         <tr><td>Windows 8.1 Enterprise N</td><td>TT4HM-HN7YT-62K67-RGRQJ-JFFXW <br /> NDRDJ-3YBP2-8WTKD-CK7VB-HT8KW</td></tr>
          <tr><td>Windows 8.1 Embedded Industry Automotive</td><td>VHXM3-NR6FT-RY6RT-CK882-KW2CJ</td></tr>
          <tr><td>Windows 8.1 Embedded Industry Enterprise</td><td>FNFKF-PWTVT-9RC8H-32HB2-JB34X</td></tr>
          <tr><td>Windows 8.1 Embedded Industry Professional</td><td>NMMPB-38DD4-R2823-62W8D-VXKJB</td></tr>
@@ -147,9 +149,9 @@
     <tbody>
          <tr><td>Windows 8 Professional</td><td>NG4HW-VH26C-733KW-K6F98-J8CK4</td></tr>
          <tr><td>Windows 8 Professional N</td><td>XCVCF-2NXM9-723PB-MHCB7-2RYQQ</td></tr>
-         <tr><td>Windows 8 Professional WMC</td><td>GNBB8-YVD74-QJHX6-27H4K-8QHDG</td></tr>
-         <tr><td>Windows 8 Enterprise</td><td>32JNW-9KQ84-P47T8-D8GGY-CWCK7</td></tr>
-         <tr><td>Windows 8 Enterprise N</td><td>JMNMF-RHW7P-DMY6X-RF3DR-X2BQT</td></tr>
+         <tr><td>Windows 8 Professional WMC</td><td>GNBB8-YVD74-QJHX6-27H4K-8QHDG <br /> NQ3PX-BBY8Y-RRHMM-TBHFW-PJ866</td></tr>
+         <tr><td>Windows 8 Enterprise</td><td>32JNW-9KQ84-P47T8-D8GGY-CWCK7 <br /> 8M9BN-YB7W9-YV3VJ-7WMGG-MKH3V</td></tr>
+         <tr><td>Windows 8 Enterprise N</td><td>JMNMF-RHW7P-DMY6X-RF3DR-X2BQT <br /> NCVKH-RB9D4-R86X8-GB8WG-4M2K6</td></tr>
          <tr><td>Windows 8 Embedded Industry Professional</td><td>JVPDN-TBWJW-PD94V-QYKJ2-KWYQM <br /> RYXVT-BNQG7-VD29F-DBMRY-HT73M</td></tr>
          <tr><td>Windows 8 Embedded Industry Enterprise</td><td>NKB3R-R2F8T-3XCDP-7Q2KW-XWYQ2</td></tr>
          <tr><td>Windows 8 Core <br /> Windows Server 2012</td><td>BN3D2-R7TKB-3YPBD-8DRP2-27GG4</td></tr>
@@ -186,7 +188,7 @@
     </colgroup>
     <thead><tr><th>Product</th><th>GVLK</th></tr></thead>
     <tbody>
-         <tr><td>Windows 7 Professional</td><td>FJ82H-XT6CR-J8D7P-XQJJ2-GPDD4</td></tr>
+         <tr><td>Windows 7 Professional</td><td>FJ82H-XT6CR-J8D7P-XQJJ2-GPDD4 <br /> MYKDJ-XV4CV-M2D3P-KDVY4-MPTW8</td></tr>
          <tr><td>Windows 7 Professional N</td><td>MRPKT-YTG23-K7D7T-X2JMM-QY7MG</td></tr>
          <tr><td>Windows 7 Professional E</td><td>W82YF-2Q76Y-63HXB-FGJG9-GF7QX</td></tr>
          <tr><td>Windows 7 Enterprise</td><td>33PXH-7Y6KF-2VJC9-XBBR8-HVTHH</td></tr>
@@ -256,16 +258,16 @@
          <tr><td>Windows 10 Enterprise N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows 10 Professional N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows 10 Professional [Preview]</td><td>XQHPH-N4D9W-M8P96-DPDFP-TMVPY</td></tr>
-         <tr><td>Windows 10 Professional WMC [Pre-Release]</td><td>NKPM6-TCVPT-3HRFX-Q4H9B-QJ34Y</td></tr>
-         <tr><td>Windows 10 IoT Core [Pre-Release]</td><td>7NX88-X6YM3-9Q3YT-CCGBF-KBVQF</td></tr>
-         <tr><td>Windows 10 Core Connected [Pre-Release]</td><td>DJMYQ-WN6HG-YJ2YX-82JDB-CWFCW</td></tr>
-         <tr><td>Windows 10 Core Connected N [Pre-Release]</td><td>JQNT7-W63G4-WX4QX-RD9M9-6CPKM</td></tr>
-         <tr><td>Windows 10 Core Connected Single Language [Pre-Release]</td><td>QQMNF-GPVQ6-BFXGG-GWRCX-7XKT7</td></tr>
-         <tr><td>Windows 10 Core Connected Country Specific [Pre-Release]</td><td>FTNXM-J4RGP-MYQCV-RVM8R-TVH24</td></tr>
+         <tr><td>Windows 10 Professional WMC [Pre-Release]</td><td>NKPM6-TCVPT-3HRFX-Q4H9B-QJ34Y <br /> 328NF-RTPQT-84J4Q-V44B8-78R2B</td></tr>
+         <tr><td>Windows 10 IoT Core [Pre-Release]</td><td>7NX88-X6YM3-9Q3YT-CCGBF-KBVQF <br /> NHY4C-KCMKV-V9K9M-7R43T-KTP64</td></tr>
+         <tr><td>Windows 10 Core Connected [Pre-Release]</td><td>DJMYQ-WN6HG-YJ2YX-82JDB-CWFCW <br /> QBWKP-NFVG3-CYGTT-724CF-FCYPW</td></tr>
+         <tr><td>Windows 10 Core Connected N [Pre-Release]</td><td>JQNT7-W63G4-WX4QX-RD9M9-6CPKM <br /> TKDDW-N77V2-WXKMG-QY6WQ-WQJXM</td></tr>
+         <tr><td>Windows 10 Core Connected Single Language [Pre-Release]</td><td>QQMNF-GPVQ6-BFXGG-GWRCX-7XKT7 <br /> RQ2MN-RKR94-P86YQ-TM76X-P3667</td></tr>
+         <tr><td>Windows 10 Core Connected Country Specific [Pre-Release]</td><td>FTNXM-J4RGP-MYQCV-RVM8R-TVH24 <br /> TNPJK-GCKPR-4WX4C-HCJHT-HFRC4</td></tr>
          <tr><td>Windows 10 Professional S [Pre-Release]</td><td>3NF4D-GF9GY-63VKH-QRC3V-7QW8P <br /> NFDD9-FX3VM-DYCKP-B8HT8-D9M2C</td></tr>
          <tr><td>Windows 10 Professional S N [Pre-Release]</td><td>KNDJ3-GVHWT-3TV4V-36K8Y-PR4PF <br /> 8Q36Y-N2F39-HRMHT-4XW33-TCQR4</td></tr>
-         <tr><td>Windows 10 Professional Student [Pre-Release]</td><td>YNXW3-HV3VB-Y83VG-KPBXM-6VH3Q</td></tr>
-         <tr><td>Windows 10 Professional Student N [Pre-Release]</td><td>8G9XJ-GN6PJ-GW787-MVV7G-GMR99</td></tr>
+         <tr><td>Windows 10 Professional Student [Pre-Release]</td><td>YNXW3-HV3VB-Y83VG-KPBXM-6VH3Q <br /> N6X24-448X6-HYV8Y-8XQ3V-DRRDQ</td></tr>
+         <tr><td>Windows 10 Professional Student N [Pre-Release]</td><td>8G9XJ-GN6PJ-GW787-MVV7G-GMR99 <br /> XHGFB-WNK7Q-BG8VG-BG2KQ-KKWX9</td></tr>
          <tr><td>Windows 10 PPIPro [Pre-Release (build 15063)]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows 8 Core / Server 2012 [RC]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows 8 Core / Server 2012 Country Specific [RC]</td><td>?????-?????-?????-?????-?????</td></tr>
@@ -286,8 +288,8 @@
          <tr><td>Windows Next Professional Student [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows Next Professional Student N [Pre-Release]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows Next Embedded Industry Professional [Beta]</td><td>XY4TQ-CXNVJ-YCT73-HH6R7-R897X</td></tr>
-         <tr><td>Windows Next Embedded Industry Enterprise [Beta]</td><td>XCNC9-BPK3C-KCCMD-FTDTC-KWY4G</td></tr>
-         <tr><td>Windows Next Embedded Industry Automotive [Beta]</td><td>GN2X2-KXTK6-P92FR-VBB9G-PDJFP</td></tr>
+         <tr><td>Windows Next Embedded Industry Enterprise [Beta]</td><td>XCNC9-BPK3C-KCCMD-FTDTC-KWY4G <br /> WN3XP-M9YFD-JRJ84-4J9FB-QJY4G</td></tr>
+         <tr><td>Windows Next Embedded Industry Automotive [Beta]</td><td>GN2X2-KXTK6-P92FR-VBB9G-PDJFP <br /> 434XB-NH62H-JG7RG-P3KMD-XHHJC</td></tr>
          <tr><td>Windows Server Next MultiPoint Standard [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows Server Next MultiPoint Premium [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows Server Next Enterprise [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
@@ -299,10 +301,10 @@
          <tr><td>Windows Server 2012 R2 Essentials [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows Server 2016 Datacenter [Preview]</td><td>VRDD2-NVGDP-K7QG8-69BR4-TVFHB</td></tr>
          <tr><td>Windows Vista Business [Preview 1]</td><td>XQYF4-QVCMY-YXQRD-9QPV8-3YP9V</td></tr>
-         <tr><td>Windows Vista Business [Preview 2]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Vista Business [Preview 2]</td><td>YVT36-YVCP2-J97GQ-7T22R-RWV8P</td></tr>
          <tr><td>Windows Vista Business N [Preview]</td><td>HGBJ9-RWD6M-6HDGW-6T2XD-JQ66F</td></tr>
          <tr><td>Windows Vista Enterprise [Preview 1]</td><td>3JHG3-Y66GP-B7F3K-JFVX2-VBH7K</td></tr>
-         <tr><td>Windows Vista Enterprise [Preview 2]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>Windows Vista Enterprise [Beta-2 build 5384]</td><td>MF9PG-RQK7R-26BPJ-TWFYK-RHXCM</td></tr>
          <tr><td>Windows Vista Enterprise N [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>Windows Longhorn Web [Preview]</td><td>MDRCM-4WKCW-J93FF-J9Q48-M6KBB</td></tr>
          <tr><td>Windows Longhorn HPC Edition [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
