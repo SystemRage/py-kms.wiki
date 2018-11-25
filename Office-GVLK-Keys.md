@@ -95,11 +95,12 @@
          <tr><td>Word 2013</td><td>6Q7VD-NX8JD-WJ2VH-88V73-4GBJ7</td></tr>
          <tr><td>Mondo 2013 [Preview]</td><td>GCGCN-6FJRM-TR9Q3-BGMWJ-78KQV</td></tr>
          <tr><td>Mondo 2013</td><td>42QTK-RN8M7-J3C4G-BBGYM-88CYV</td></tr>
+         <tr><td>Mondo 2013 Retail</td><td>?????-?????-?????-?????-?????</td></tr>
          <tr><td>SharePoint Workspace (Groove) 2013 [Preview]</td><td>WVCGG-NK4FG-7XKXM-BD4WF-3C624</td></tr>
          <tr><td>SharePoint Workspace (Groove) 2013</td><td>H7R7V-WPNXQ-WCYYC-76BGV-VT7GH</td></tr>
-         <tr><td>SharePoint Designer (Frontpage) 2013 [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
-         <tr><td>SharePoint Designer (Frontpage) 2013</td><td>GYJRG-NMYMF-VGBM4-T3QD4-842DW</td></tr>
-         <tr><td>Mondo 2013 Retail</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>SharePoint Designer (Frontpage) 2013 Retail [Preview]</td><td>?????-?????-?????-?????-?????</td></tr>
+         <tr><td>SharePoint Designer (Frontpage) 2013 Retail</td><td>GYJRG-NMYMF-VGBM4-T3QD4-842DW</td></tr>
+         
     </tbody>
 </table>
 		
@@ -129,7 +130,7 @@
          <tr><td>Word 2010</td><td>HVHB3-C6FV7-KQX9W-YQG79-CRY7T</td></tr>
          <tr><td>Small Business Basics 2010</td><td>D6QFG-VBYP2-XQHM7-J97RH-VVRCK</td></tr>
          <tr><td>Starter 2010 Retail</td><td>VXHHB-W7HBD-7M342-RJ7P8-CHBD6</td></tr>
-         <tr><td>SharePoint Designer (Frontpage) 2010</td><td>H48K6-FB4Y6-P83GH-9J7XG-HDKKX</td></tr>
+         <tr><td>SharePoint Designer (Frontpage) 2010 Retail</td><td>H48K6-FB4Y6-P83GH-9J7XG-HDKKX</td></tr>
          <tr><td>Office Mondo 1 2010</td><td>YBJTT-JG6MD-V9Q7P-DBKXJ-38W9R</td></tr>
          <tr><td>Office Mondo 2 2010</td><td>7TC2V-WXF6P-TD7RT-BQRXR-B8K32</td></tr> 
     </tbody>
